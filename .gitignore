@@ -1,0 +1,33 @@
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local environment files (keep .env.example tracked)
+.env
+.env.local
+
+# Local SQLite test database generated during pytest
+*.db
+*.sqlite
+*.sqlite3
+test_bioparse.db
+
+# Temporary AWS Lambda build artifacts (created & cleaned by Jenkinsfile)
+lambda_worker/pkg/
+*.zip
+
+# IDE & OS files
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp

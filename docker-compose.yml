@@ -1,0 +1,13 @@
+services:
+  bioparse-backend:
+    build: .
+    container_name: bioparse-backend
+    env_file: .env
+    networks:
+      - bioparse-net
+    mem_limit: 256m
+    restart: unless-stopped
+
+networks:
+  bioparse-net:
+    external: true
