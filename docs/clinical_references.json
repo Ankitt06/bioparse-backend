@@ -1,0 +1,134 @@
+{
+ "meta": {
+  "generated": "2026-11-16",
+  "evidence_levels": {
+   "L1": "Confirmed in primary/peer-reviewed or registry data - NONE assigned in this build (requires source verification).",
+   "L2": "Documented breed predisposition listed in the user-supplied PDF (secondary source; not independently verified).",
+   "L3": "General age-related / life-stage guidance informed by named guidelines (not opened in this build).",
+   "L4": "Estimate (general veterinary knowledge, e.g. typical onset window). Not a prevalence or probability.",
+   "L5": "Unknown / not available."
+  },
+  "warning": "Only the user PDF was opened during this build. All other references are NAMED guidelines/registries and must be verified before being cited as evidence."
+ },
+ "references": [
+  {
+   "reference_id": "REF-USER-PDF",
+   "citation": "User-supplied \"Veterinary Canine Breed Reference Manual\" (PDF, 8 pages, 154 breeds). Secondary source; its own disclaimer notes AI-generated content may contain mistakes.",
+   "type": "supplied_document",
+   "url": null,
+   "verification_status": "parsed_in_build"
+  },
+  {
+   "reference_id": "REF-AAHA-LIFESTAGE",
+   "citation": "Creevy KE et al. 2019 AAHA Canine Life Stage Guidelines. J Am Anim Hosp Assoc 2019;55(6):267-290.",
+   "type": "guideline",
+   "url": "https://www.aaha.org",
+   "verification_status": "named_not_opened"
+  },
+  {
+   "reference_id": "REF-WSAVA-VAX",
+   "citation": "WSAVA Vaccination Guidelines Group. Guidelines for the vaccination of dogs and cats (current edition).",
+   "type": "guideline",
+   "url": "https://wsava.org/global-guidelines/vaccination-guidelines/",
+   "verification_status": "named_not_opened"
+  },
+  {
+   "reference_id": "REF-AAHA-VAX",
+   "citation": "AAHA Canine Vaccination Guidelines (current edition).",
+   "type": "guideline",
+   "url": "https://www.aaha.org",
+   "verification_status": "named_not_opened"
+  },
+  {
+   "reference_id": "REF-WSAVA-NUTR",
+   "citation": "WSAVA Global Nutrition Guidelines / Nutritional Assessment Guidelines (incl. body & muscle condition scoring).",
+   "type": "guideline",
+   "url": "https://wsava.org/global-guidelines/global-nutrition-guidelines/",
+   "verification_status": "named_not_opened"
+  },
+  {
+   "reference_id": "REF-AAHA-NUTR",
+   "citation": "Cline MG et al. 2021 AAHA Nutrition and Weight Management Guidelines for Dogs and Cats. J Am Anim Hosp Assoc 2021;57(4):153-178.",
+   "type": "guideline",
+   "url": "https://www.aaha.org",
+   "verification_status": "named_not_opened"
+  },
+  {
+   "reference_id": "REF-AAHA-EOL",
+   "citation": "AAHA/IAAHPC End-of-Life Care Guidelines (2016) and later palliative/hospice resources.",
+   "type": "guideline",
+   "url": "https://www.aaha.org",
+   "verification_status": "named_not_opened"
+  },
+  {
+   "reference_id": "REF-AAHA-PAIN",
+   "citation": "AAHA/AAFP Pain Management Guidelines for Dogs and Cats (2022).",
+   "type": "guideline",
+   "url": "https://www.aaha.org",
+   "verification_status": "named_not_opened"
+  },
+  {
+   "reference_id": "REF-ESCCAP",
+   "citation": "ESCCAP guidelines for control of helminths and ectoparasites in dogs and cats.",
+   "type": "guideline",
+   "url": "https://www.esccap.org",
+   "verification_status": "named_not_opened"
+  },
+  {
+   "reference_id": "REF-CAPC",
+   "citation": "Companion Animal Parasite Council (CAPC) canine parasite guidelines, incl. heartworm.",
+   "type": "guideline",
+   "url": "https://capcvet.org",
+   "verification_status": "named_not_opened"
+  },
+  {
+   "reference_id": "REF-OFA",
+   "citation": "Orthopedic Foundation for Animals (OFA) / CHIC breed health testing recommendations.",
+   "type": "registry",
+   "url": "https://ofa.org",
+   "verification_status": "named_not_opened"
+  },
+  {
+   "reference_id": "REF-UCD-VGL",
+   "citation": "UC Davis Veterinary Genetics Laboratory: canine genetic tests.",
+   "type": "laboratory",
+   "url": "https://vgl.ucdavis.edu",
+   "verification_status": "named_not_opened"
+  },
+  {
+   "reference_id": "REF-ACVIM-MMVD",
+   "citation": "Keene BW et al. ACVIM consensus guidelines for diagnosis and treatment of myxomatous mitral valve disease in dogs. J Vet Intern Med 2019;33:1127-1140.",
+   "type": "consensus_statement",
+   "url": null,
+   "verification_status": "named_not_opened"
+  },
+  {
+   "reference_id": "REF-IRIS",
+   "citation": "International Renal Interest Society (IRIS) staging and treatment guidelines for CKD.",
+   "type": "guideline",
+   "url": "http://www.iris-kidney.com",
+   "verification_status": "named_not_opened"
+  },
+  {
+   "reference_id": "REF-VOHC",
+   "citation": "Veterinary Oral Health Council (VOHC) accepted products.",
+   "type": "registry",
+   "url": "https://vohc.org",
+   "verification_status": "named_not_opened"
+  },
+  {
+   "reference_id": "REF-WHO-RABIES",
+   "citation": "WHO rabies fact sheet; India National Action Plan for Dog Mediated Rabies Elimination (NAPRE) - follow current state/municipal rules.",
+   "type": "public_health",
+   "url": "https://www.who.int/health-topics/rabies",
+   "verification_status": "named_not_opened"
+  },
+  {
+   "reference_id": "REF-GENERAL-TEXT",
+   "citation": "General veterinary textbook knowledge (e.g. Ettinger's Textbook of Veterinary Internal Medicine; Fossum Small Animal Surgery; Gelatt Veterinary Ophthalmology). Chapter-level citations are NOT yet attached.",
+   "type": "textbook_general",
+   "url": null,
+   "verification_status": "not_traceable_to_passage"
+  }
+ ]
+}

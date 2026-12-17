@@ -1,0 +1,485 @@
+{
+ "meta": {
+  "generated": "2026-11-16",
+  "warning": "Triage-support information only; not a validated emergency protocol."
+ },
+ "emergencies": [
+  {
+   "emergency_id": "EM-GDV",
+   "name": "Suspected GDV (bloat)",
+   "urgency_level": "IMMEDIATE_EMERGENCY",
+   "emergency_signs": [
+    "unproductive retching",
+    "distended tense abdomen",
+    "hypersalivation",
+    "restlessness",
+    "collapse"
+   ],
+   "linked_condition_ids": [
+    "CND-111"
+   ],
+   "breeds_with_listed_predisposition": [
+    "Akita",
+    "Bakharwal Dog",
+    "Basset Hound",
+    "Bernese Mountain Dog",
+    "Black and Tan Coonhound",
+    "Bloodhound",
+    "Borzoi",
+    "Bouvier des Flandres",
+    "Briard",
+    "Bullmastiff",
+    "Cane Corso",
+    "Collie (Rough / Smooth)",
+    "Doberman Pinscher",
+    "Gaddi Kutta (Himalayan Sheepdog)",
+    "German Shepherd Dog",
+    "German Shorthaired Pointer",
+    "German Wirehaired Pointer",
+    "Gordon Setter",
+    "Great Dane",
+    "Greater Swiss Mountain Dog",
+    "Greyhound",
+    "Irish Setter",
+    "Irish Wolfhound",
+    "Komondor",
+    "Kuvasz",
+    "Mastiff (English)",
+    "Mudhol Hound (Caravan Hound)",
+    "Newfoundland",
+    "Otterhound",
+    "Poodle (Toy / Miniature / Standard)",
+    "Rampur Greyhound",
+    "Saint Bernard",
+    "Scottish Deerhound",
+    "Weimaraner"
+   ],
+   "owner_action_summary": "Go to an emergency veterinarian immediately; do not wait for signs to improve.",
+   "evidence_level": "L3/L4",
+   "disclaimer": "Triage-support text only. Not a validated emergency protocol; clinical judgement overrides."
+  },
+  {
+   "emergency_id": "EM-HEAT",
+   "name": "Heat stroke",
+   "urgency_level": "IMMEDIATE_EMERGENCY",
+   "emergency_signs": [
+    "heavy panting",
+    "drooling",
+    "collapse",
+    "bright red gums",
+    "vomiting after heat/exercise"
+   ],
+   "linked_condition_ids": [
+    "CND-157"
+   ],
+   "breeds_with_listed_predisposition": [
+    "Bakharwal Dog",
+    "French Bulldog",
+    "Gaddi Kutta (Himalayan Sheepdog)"
+   ],
+   "owner_action_summary": "Move to shade, begin gradual cooling and go to a veterinarian immediately.",
+   "evidence_level": "L3/L4",
+   "disclaimer": "Triage-support text only. Not a validated emergency protocol; clinical judgement overrides."
+  },
+  {
+   "emergency_id": "EM-BOAS-CRISIS",
+   "name": "Upper-airway obstruction crisis (brachycephalic)",
+   "urgency_level": "IMMEDIATE_EMERGENCY",
+   "emergency_signs": [
+    "severe noisy breathing",
+    "blue/grey gums",
+    "collapse",
+    "extreme distress"
+   ],
+   "linked_condition_ids": [
+    "CND-152",
+    "CND-153",
+    "CND-039"
+   ],
+   "breeds_with_listed_predisposition": [
+    "Affenpinscher",
+    "Boston Terrier",
+    "Bouvier des Flandres",
+    "Boxer",
+    "Brussels Griffon",
+    "Bulldog (English)",
+    "Dogue de Bordeaux",
+    "English Toy Spaniel",
+    "French Bulldog",
+    "Maltese",
+    "Norfolk / Norwich Terrier",
+    "Pekingese",
+    "Pomeranian",
+    "Pug",
+    "Shih Tzu",
+    "Silky Terrier",
+    "Yorkshire Terrier"
+   ],
+   "owner_action_summary": "Immediate veterinary care; keep calm and cool.",
+   "evidence_level": "L3/L4",
+   "disclaimer": "Triage-support text only. Not a validated emergency protocol; clinical judgement overrides."
+  },
+  {
+   "emergency_id": "EM-SEIZURE",
+   "name": "Prolonged seizure / cluster seizures",
+   "urgency_level": "IMMEDIATE_EMERGENCY",
+   "emergency_signs": [
+    "seizure >5 minutes",
+    "multiple seizures in 24 hours",
+    "not recovering between seizures"
+   ],
+   "linked_condition_ids": [
+    "CND-029"
+   ],
+   "breeds_with_listed_predisposition": [
+    "Australian Shepherd",
+    "Beagle",
+    "Belgian Tervuren / Sheepdog",
+    "Border Collie",
+    "Brittany",
+    "Cane Corso",
+    "English Foxhound",
+    "Finnish Spitz",
+    "Greater Swiss Mountain Dog",
+    "Harrier",
+    "Italian Greyhound",
+    "Keeshond",
+    "Petit Basset Griffon Vendeen",
+    "Pointer (English)",
+    "Vizsla",
+    "Welsh Springer Spaniel"
+   ],
+   "owner_action_summary": "Immediate veterinary care; protect from injury.",
+   "evidence_level": "L3/L4",
+   "disclaimer": "Triage-support text only. Not a validated emergency protocol; clinical judgement overrides."
+  },
+  {
+   "emergency_id": "EM-URETHRAL",
+   "name": "Urinary obstruction",
+   "urgency_level": "IMMEDIATE_EMERGENCY",
+   "emergency_signs": [
+    "straining without passing urine",
+    "crying in pain",
+    "distended bladder"
+   ],
+   "linked_condition_ids": [
+    "CND-121"
+   ],
+   "breeds_with_listed_predisposition": [
+    "Bichon Frise",
+    "Black Russian Terrier",
+    "Dalmatian",
+    "Miniature Schnauzer"
+   ],
+   "owner_action_summary": "Immediate veterinary care.",
+   "evidence_level": "L3/L4",
+   "disclaimer": "Triage-support text only. Not a validated emergency protocol; clinical judgement overrides."
+  },
+  {
+   "emergency_id": "EM-IVDD-PARALYSIS",
+   "name": "Acute spinal cord injury / IVDD with paralysis",
+   "urgency_level": "IMMEDIATE_EMERGENCY",
+   "emergency_signs": [
+    "sudden inability to walk",
+    "dragging limbs",
+    "loss of deep pain",
+    "severe back/neck pain"
+   ],
+   "linked_condition_ids": [
+    "CND-014",
+    "CND-026"
+   ],
+   "breeds_with_listed_predisposition": [
+    "Basset Hound",
+    "Beagle",
+    "Cardigan Welsh Corgi",
+    "Clumber Spaniel",
+    "Dachshund",
+    "Dandie Dinmont Terrier",
+    "Doberman Pinscher",
+    "French Bulldog",
+    "Great Dane",
+    "Pekingese",
+    "Pembroke Welsh Corgi",
+    "Sealyham Terrier",
+    "Skye Terrier"
+   ],
+   "owner_action_summary": "Restrict movement and seek urgent veterinary/neurology care.",
+   "evidence_level": "L3/L4",
+   "disclaimer": "Triage-support text only. Not a validated emergency protocol; clinical judgement overrides."
+  },
+  {
+   "emergency_id": "EM-HEMORRHAGE",
+   "name": "Internal bleeding / ruptured tumour",
+   "urgency_level": "IMMEDIATE_EMERGENCY",
+   "emergency_signs": [
+    "sudden collapse",
+    "pale gums",
+    "distended abdomen",
+    "weakness"
+   ],
+   "linked_condition_ids": [
+    "CND-145",
+    "CND-132"
+   ],
+   "breeds_with_listed_predisposition": [
+    "Belgian Malinois",
+    "Doberman Pinscher",
+    "Flat-Coated Retriever",
+    "German Shorthaired Pointer",
+    "German Wirehaired Pointer",
+    "Golden Retriever",
+    "Kuvasz",
+    "Lakeland Terrier",
+    "Leonberger",
+    "Manchester Terrier",
+    "Papillon",
+    "Pembroke Welsh Corgi",
+    "Saluki",
+    "Scottish Terrier",
+    "Shetland Sheepdog",
+    "Toy Fox Terrier",
+    "Vizsla",
+    "Whippet"
+   ],
+   "owner_action_summary": "Immediate veterinary care.",
+   "evidence_level": "L3/L4",
+   "disclaimer": "Triage-support text only. Not a validated emergency protocol; clinical judgement overrides."
+  },
+  {
+   "emergency_id": "EM-ADDISON",
+   "name": "Addisonian crisis",
+   "urgency_level": "IMMEDIATE_EMERGENCY",
+   "emergency_signs": [
+    "collapse",
+    "severe weakness",
+    "vomiting",
+    "slow heart rate"
+   ],
+   "linked_condition_ids": [
+    "CND-083"
+   ],
+   "breeds_with_listed_predisposition": [
+    "Bearded Collie",
+    "Great Pyrenees",
+    "Nova Scotia Duck Tolling Retriever",
+    "Poodle (Toy / Miniature / Standard)",
+    "Portuguese Water Dog",
+    "Soft Coated Wheaten Terrier",
+    "West Highland White Terrier"
+   ],
+   "owner_action_summary": "Immediate veterinary care.",
+   "evidence_level": "L3/L4",
+   "disclaimer": "Triage-support text only. Not a validated emergency protocol; clinical judgement overrides."
+  },
+  {
+   "emergency_id": "EM-HYPOGLYC",
+   "name": "Hypoglycaemia in toy/young dogs",
+   "urgency_level": "IMMEDIATE_EMERGENCY",
+   "emergency_signs": [
+    "tremors",
+    "weakness",
+    "seizures",
+    "unresponsive"
+   ],
+   "linked_condition_ids": [
+    "CND-087"
+   ],
+   "breeds_with_listed_predisposition": [
+    "Chihuahua",
+    "Yorkshire Terrier"
+   ],
+   "owner_action_summary": "Immediate veterinary care.",
+   "evidence_level": "L3/L4",
+   "disclaimer": "Triage-support text only. Not a validated emergency protocol; clinical judgement overrides."
+  },
+  {
+   "emergency_id": "EM-PARVO",
+   "name": "Suspected parvovirus",
+   "urgency_level": "IMMEDIATE_EMERGENCY",
+   "emergency_signs": [
+    "bloody diarrhoea",
+    "repeated vomiting",
+    "lethargy in unvaccinated/incompletely vaccinated puppy"
+   ],
+   "linked_condition_ids": [
+    "CND-168"
+   ],
+   "breeds_with_listed_predisposition": [
+    "Indian Pariah Dog (INDog)"
+   ],
+   "owner_action_summary": "Immediate veterinary care; isolate from other dogs.",
+   "evidence_level": "L3/L4",
+   "disclaimer": "Triage-support text only. Not a validated emergency protocol; clinical judgement overrides."
+  },
+  {
+   "emergency_id": "EM-DYSTOCIA",
+   "name": "Dystocia",
+   "urgency_level": "IMMEDIATE_EMERGENCY",
+   "emergency_signs": [
+    "prolonged straining with no puppy",
+    "green discharge before first puppy",
+    "exhaustion"
+   ],
+   "linked_condition_ids": [
+    "CND-164"
+   ],
+   "breeds_with_listed_predisposition": [
+    "Bulldog (English)",
+    "French Bulldog"
+   ],
+   "owner_action_summary": "Immediate veterinary care.",
+   "evidence_level": "L3/L4",
+   "disclaimer": "Triage-support text only. Not a validated emergency protocol; clinical judgement overrides."
+  },
+  {
+   "emergency_id": "EM-CHF",
+   "name": "Acute heart failure",
+   "urgency_level": "IMMEDIATE_EMERGENCY",
+   "emergency_signs": [
+    "laboured breathing at rest",
+    "blue gums",
+    "collapse",
+    "frothy cough"
+   ],
+   "linked_condition_ids": [
+    "CND-001",
+    "CND-002",
+    "CND-005",
+    "CND-006"
+   ],
+   "breeds_with_listed_predisposition": [
+    "Airedale Terrier",
+    "Borzoi",
+    "Bouvier des Flandres",
+    "Boxer",
+    "Bullmastiff",
+    "Cavalier King Charles Spaniel",
+    "Chihuahua",
+    "Doberman Pinscher",
+    "Dogue de Bordeaux",
+    "English Toy Spaniel",
+    "German Shorthaired Pointer",
+    "Golden Retriever",
+    "Great Dane",
+    "Irish Wolfhound",
+    "Keeshond",
+    "Leonberger",
+    "Mastiff (English)",
+    "Newfoundland",
+    "Norfolk / Norwich Terrier",
+    "Rottweiler",
+    "Saint Bernard",
+    "Scottish Deerhound",
+    "Whippet"
+   ],
+   "owner_action_summary": "Immediate veterinary care; keep calm.",
+   "evidence_level": "L3/L4",
+   "disclaimer": "Triage-support text only. Not a validated emergency protocol; clinical judgement overrides."
+  },
+  {
+   "emergency_id": "EM-GLAUCOMA",
+   "name": "Acute glaucoma / lens luxation",
+   "urgency_level": "URGENT_SAME_DAY",
+   "emergency_signs": [
+    "painful red cloudy eye",
+    "squinting",
+    "dilated pupil"
+   ],
+   "linked_condition_ids": [
+    "CND-063",
+    "CND-064"
+   ],
+   "breeds_with_listed_predisposition": [
+    "Australian Cattle Dog",
+    "Basset Hound",
+    "Bouvier des Flandres",
+    "Chinese Crested",
+    "Cocker Spaniel (American/English)",
+    "Dandie Dinmont Terrier",
+    "Flat-Coated Retriever",
+    "Fox Terrier (Smooth/Wire)",
+    "Jack Russell / Parson Russell Terrier",
+    "Lakeland Terrier",
+    "Manchester Terrier",
+    "Miniature Bull Terrier",
+    "Petit Basset Griffon Vendeen",
+    "Sealyham Terrier",
+    "Shiba Inu",
+    "Tibetan Terrier",
+    "Toy Fox Terrier",
+    "Welsh Springer Spaniel",
+    "Welsh Terrier"
+   ],
+   "owner_action_summary": "Same-day ophthalmic assessment - vision can be lost within hours.",
+   "evidence_level": "L3/L4",
+   "disclaimer": "Triage-support text only. Not a validated emergency protocol; clinical judgement overrides."
+  },
+  {
+   "emergency_id": "EM-IMHA",
+   "name": "Acute haemolytic anaemia",
+   "urgency_level": "URGENT_SAME_DAY",
+   "emergency_signs": [
+    "pale/yellow gums",
+    "dark urine",
+    "weakness"
+   ],
+   "linked_condition_ids": [
+    "CND-140",
+    "CND-167"
+   ],
+   "breeds_with_listed_predisposition": [
+    "Chippiparai",
+    "Cocker Spaniel (American/English)",
+    "Combai",
+    "Indian Pariah Dog (INDog)"
+   ],
+   "owner_action_summary": "Same-day veterinary care.",
+   "evidence_level": "L3/L4",
+   "disclaimer": "Triage-support text only. Not a validated emergency protocol; clinical judgement overrides."
+  },
+  {
+   "emergency_id": "EM-PANCREATITIS",
+   "name": "Acute pancreatitis / acute abdomen",
+   "urgency_level": "URGENT_SAME_DAY",
+   "emergency_signs": [
+    "repeated vomiting",
+    "abdominal pain",
+    "lethargy"
+   ],
+   "linked_condition_ids": [
+    "CND-115",
+    "CND-116"
+   ],
+   "breeds_with_listed_predisposition": [
+    "Miniature Schnauzer",
+    "Shetland Sheepdog"
+   ],
+   "owner_action_summary": "Same-day veterinary care.",
+   "evidence_level": "L3/L4",
+   "disclaimer": "Triage-support text only. Not a validated emergency protocol; clinical judgement overrides."
+  },
+  {
+   "emergency_id": "EM-ULCER",
+   "name": "Corneal ulcer",
+   "urgency_level": "URGENT_SAME_DAY",
+   "emergency_signs": [
+    "squinting",
+    "tearing",
+    "cloudy cornea"
+   ],
+   "linked_condition_ids": [
+    "CND-074"
+   ],
+   "breeds_with_listed_predisposition": [
+    "Boston Terrier",
+    "Japanese Chin",
+    "Pekingese",
+    "Pug"
+   ],
+   "owner_action_summary": "Same-day ophthalmic assessment.",
+   "evidence_level": "L3/L4",
+   "disclaimer": "Triage-support text only. Not a validated emergency protocol; clinical judgement overrides."
+  }
+ ]
+}

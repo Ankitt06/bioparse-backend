@@ -1,21 +1,39 @@
 import os
 import uuid
+from contextlib import asynccontextmanager
+from typing import cast
 from fastapi import FastAPI, Depends, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from sqlalchemy.orm import Session
 from prometheus_fastapi_instrumentator import Instrumentator
 import boto3
 
-from .database import Base, engine, get_db
+from .database import Base, SessionLocal, engine, get_db
 from .models import Pet, ReportUpload, BreedCategory, PetCase, CaseEvent, AnonymizedPetCase
 from .schemas import PetCreate, CategoryCreate, ManualEventCreate, VetReportExtraction
+from .seed import seed_categories
 from .services.unit_converter import normalize_unit, is_physiologically_plausible
 from .services.deduplicator import reconcile_or_insert_event
 from .services.recommender import generate_cohort_recommendations
 
 Base.metadata.create_all(bind=engine)
 
-app = FastAPI(title="BioParse AI v1 — Veterinary Clinical Intelligence", version="1.0.0")
+
+@asynccontextmanager
+async def lifespan(_app: FastAPI):
+    db = SessionLocal()
+    try:
+        seed_categories(db)
+    finally:
+        db.close()
+    yield
+
+
+app = FastAPI(
+    title="BioParse AI v1 — Veterinary Clinical Intelligence",
+    version="1.0.0",
+    lifespan=lifespan,
+)
 app.add_middleware(CORSMiddleware, allow_origins=["*"], allow_methods=["*"], allow_headers=["*"])
 Instrumentator().instrument(app).expose(app)
 
@@ -140,7 +158,7 @@ def ingest_pdf_extraction(
 
     for m in data.markers:
         norm_val, norm_unit = normalize_unit(m.test_name, m.value, m.unit)
-        if not is_physiologically_plausible(pet.species, m.test_name, norm_val):
+        if not is_physiologically_plausible(cast(str, pet.species), m.test_name, norm_val):
             case.review_status = "NEEDS_REVIEW"
 
         reconcile_or_insert_event(

@@ -1,0 +1,4336 @@
+{
+ "meta": {
+  "note": "Maps are possibilities only; symptoms are never presented as definitive diagnoses.",
+  "generated": "2026-11-16"
+ },
+ "symptom_to_possible_conditions": [
+  {
+   "symptom": "abdominal distension",
+   "possible_conditions": [
+    "CND-145"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "abdominal pain",
+   "possible_conditions": [
+    "CND-059",
+    "CND-112",
+    "CND-114",
+    "CND-116",
+    "CND-117",
+    "CND-119"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "abdominal pain (prayer position)",
+   "possible_conditions": [
+    "CND-115"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "acute or progressive hind-limb lameness",
+   "possible_conditions": [
+    "CND-013"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "aggression",
+   "possible_conditions": [
+    "CND-165"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "anorexia",
+   "possible_conditions": [
+    "CND-115",
+    "CND-116"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "apnoea after standard barbiturate/propofol dosing",
+   "possible_conditions": [
+    "CND-158"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "appetite change",
+   "possible_conditions": [
+    "CND-059",
+    "CND-112",
+    "CND-114",
+    "CND-117",
+    "CND-119"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "arrhythmia",
+   "possible_conditions": [
+    "CND-145"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "ascites",
+   "possible_conditions": [
+    "CND-002"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "ataxia",
+   "possible_conditions": [
+    "CND-028",
+    "CND-034",
+    "CND-035",
+    "CND-036",
+    "CND-037",
+    "CND-038",
+    "CND-040",
+    "CND-041",
+    "CND-042",
+    "CND-043",
+    "CND-044",
+    "CND-045",
+    "CND-046",
+    "CND-048",
+    "CND-049",
+    "CND-050",
+    "CND-051",
+    "CND-052",
+    "CND-053",
+    "CND-054",
+    "CND-055",
+    "CND-056",
+    "CND-057"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "bcs >= 7/9",
+   "possible_conditions": [
+    "CND-161"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "behaviour change",
+   "possible_conditions": [
+    "CND-028",
+    "CND-031",
+    "CND-034",
+    "CND-035",
+    "CND-036",
+    "CND-037",
+    "CND-038",
+    "CND-040",
+    "CND-041",
+    "CND-042",
+    "CND-043",
+    "CND-044",
+    "CND-045",
+    "CND-046",
+    "CND-048",
+    "CND-049",
+    "CND-050",
+    "CND-051",
+    "CND-052",
+    "CND-053",
+    "CND-054",
+    "CND-055",
+    "CND-056",
+    "CND-057"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "behaviour change in young dogs",
+   "possible_conditions": [
+    "CND-047"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "bleeding",
+   "possible_conditions": [
+    "CND-110",
+    "CND-147",
+    "CND-149",
+    "CND-150",
+    "CND-151"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "bleeding tendency",
+   "possible_conditions": [
+    "CND-133",
+    "CND-134",
+    "CND-135",
+    "CND-136",
+    "CND-137",
+    "CND-138",
+    "CND-139",
+    "CND-141",
+    "CND-142",
+    "CND-143"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "borborygmus",
+   "possible_conditions": [
+    "CND-113"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "bow-legged stance",
+   "possible_conditions": [
+    "CND-012"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "bradycardia",
+   "possible_conditions": [
+    "CND-083"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "bright red/pale gums",
+   "possible_conditions": [
+    "CND-157"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "bruising",
+   "possible_conditions": [
+    "CND-133",
+    "CND-134",
+    "CND-135",
+    "CND-136",
+    "CND-137",
+    "CND-138",
+    "CND-139",
+    "CND-141",
+    "CND-142",
+    "CND-143"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "bruising/petechiae",
+   "possible_conditions": [
+    "CND-167"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "bumping into objects",
+   "possible_conditions": [
+    "CND-061"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "bunny-hopping gait",
+   "possible_conditions": [
+    "CND-010"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "cataracts",
+   "possible_conditions": [
+    "CND-085"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "chorioretinal hypoplasia",
+   "possible_conditions": [
+    "CND-065"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "chronic weight loss despite ravenous appetite",
+   "possible_conditions": [
+    "CND-113"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "circling",
+   "possible_conditions": [
+    "CND-031"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "cloudiness",
+   "possible_conditions": [
+    "CND-066",
+    "CND-067",
+    "CND-068",
+    "CND-069",
+    "CND-071",
+    "CND-075",
+    "CND-076",
+    "CND-077",
+    "CND-078",
+    "CND-079"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "cloudy cornea",
+   "possible_conditions": [
+    "CND-063",
+    "CND-064",
+    "CND-074"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "cluster seizures",
+   "possible_conditions": [
+    "CND-029"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "coat changes",
+   "possible_conditions": [
+    "CND-081",
+    "CND-082",
+    "CND-086",
+    "CND-088"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "cold intolerance",
+   "possible_conditions": [
+    "CND-080"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "collapse",
+   "possible_conditions": [
+    "CND-005",
+    "CND-087",
+    "CND-111",
+    "CND-157"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "collapse (addisonian crisis)",
+   "possible_conditions": [
+    "CND-083"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "collapse/syncope",
+   "possible_conditions": [
+    "CND-002"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "colobomas",
+   "possible_conditions": [
+    "CND-065"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "coprophagia",
+   "possible_conditions": [
+    "CND-113"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "corneal ulcers",
+   "possible_conditions": [
+    "CND-070"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "cough",
+   "possible_conditions": [
+    "CND-001",
+    "CND-002",
+    "CND-003",
+    "CND-004",
+    "CND-007",
+    "CND-008",
+    "CND-009",
+    "CND-039",
+    "CND-120",
+    "CND-154",
+    "CND-155",
+    "CND-156"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "cranial drawer/tibial thrust",
+   "possible_conditions": [
+    "CND-013"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "crossing limbs",
+   "possible_conditions": [
+    "CND-026"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "crusting",
+   "possible_conditions": [
+    "CND-089",
+    "CND-091",
+    "CND-093",
+    "CND-094",
+    "CND-095",
+    "CND-096",
+    "CND-097",
+    "CND-098",
+    "CND-099",
+    "CND-100",
+    "CND-101",
+    "CND-102",
+    "CND-103",
+    "CND-104",
+    "CND-105",
+    "CND-106",
+    "CND-107",
+    "CND-108"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "cyanosis",
+   "possible_conditions": [
+    "CND-039",
+    "CND-120",
+    "CND-154",
+    "CND-155",
+    "CND-156"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "cyanosis or collapse",
+   "possible_conditions": [
+    "CND-152"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "dark urine",
+   "possible_conditions": [
+    "CND-140"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "dehydration",
+   "possible_conditions": [
+    "CND-168"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "diarrhoea",
+   "possible_conditions": [
+    "CND-059",
+    "CND-112",
+    "CND-114",
+    "CND-115",
+    "CND-117",
+    "CND-119"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "difficulty eating",
+   "possible_conditions": [
+    "CND-060",
+    "CND-162",
+    "CND-163"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "difficulty rising",
+   "possible_conditions": [
+    "CND-010"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "dilated pupils",
+   "possible_conditions": [
+    "CND-061"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "dilated unresponsive pupil",
+   "possible_conditions": [
+    "CND-063"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "discharge",
+   "possible_conditions": [
+    "CND-066",
+    "CND-067",
+    "CND-068",
+    "CND-069",
+    "CND-071",
+    "CND-075",
+    "CND-076",
+    "CND-077",
+    "CND-078",
+    "CND-079",
+    "CND-109"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "disorientation",
+   "possible_conditions": [
+    "CND-087"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "distended tense abdomen",
+   "possible_conditions": [
+    "CND-111"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "drooling",
+   "possible_conditions": [
+    "CND-060",
+    "CND-157",
+    "CND-162",
+    "CND-163"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "dry eye risk",
+   "possible_conditions": [
+    "CND-072"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "dull coat",
+   "possible_conditions": [
+    "CND-092"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "dull coat/symmetrical hair loss",
+   "possible_conditions": [
+    "CND-080"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "dull cornea",
+   "possible_conditions": [
+    "CND-073"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "ear scratching",
+   "possible_conditions": [
+    "CND-109"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "elbow joint effusion",
+   "possible_conditions": [
+    "CND-011"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "enlarged globe",
+   "possible_conditions": [
+    "CND-063"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "epistaxis",
+   "possible_conditions": [
+    "CND-132"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "erythema",
+   "possible_conditions": [
+    "CND-109"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "excessive panting",
+   "possible_conditions": [
+    "CND-157"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "exercise and heat intolerance",
+   "possible_conditions": [
+    "CND-152"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "exercise intolerance",
+   "possible_conditions": [
+    "CND-001",
+    "CND-002",
+    "CND-003",
+    "CND-004",
+    "CND-005",
+    "CND-006",
+    "CND-007",
+    "CND-008",
+    "CND-009",
+    "CND-039",
+    "CND-120",
+    "CND-153",
+    "CND-154",
+    "CND-155",
+    "CND-156",
+    "CND-161"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "eyelid rolled inward",
+   "possible_conditions": [
+    "CND-070"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "facial swelling",
+   "possible_conditions": [
+    "CND-162"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "fast breathing",
+   "possible_conditions": [
+    "CND-002",
+    "CND-003",
+    "CND-004",
+    "CND-007",
+    "CND-008",
+    "CND-009"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "fast/laboured breathing at rest",
+   "possible_conditions": [
+    "CND-001"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "fever",
+   "possible_conditions": [
+    "CND-032",
+    "CND-140",
+    "CND-144",
+    "CND-167",
+    "CND-168"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "firm painful swelling on a limb (metaphysis)",
+   "possible_conditions": [
+    "CND-025"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "forelimb lameness (often after rest)",
+   "possible_conditions": [
+    "CND-011"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "frequent corneal ulcers",
+   "possible_conditions": [
+    "CND-073"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "frequent small urinations",
+   "possible_conditions": [
+    "CND-121"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "gagging/regurgitation",
+   "possible_conditions": [
+    "CND-152"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "generalised or focal seizures",
+   "possible_conditions": [
+    "CND-029"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "gi ulcer signs when systemic",
+   "possible_conditions": [
+    "CND-148"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "gingivitis",
+   "possible_conditions": [
+    "CND-162"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "green discharge without delivery",
+   "possible_conditions": [
+    "CND-164"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "gum bleeding",
+   "possible_conditions": [
+    "CND-132"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "haematuria",
+   "possible_conditions": [
+    "CND-121",
+    "CND-122",
+    "CND-123",
+    "CND-124",
+    "CND-125",
+    "CND-126",
+    "CND-127",
+    "CND-128",
+    "CND-129",
+    "CND-131",
+    "CND-132"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "haemorrhagic diarrhoea",
+   "possible_conditions": [
+    "CND-168"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "hair loss",
+   "possible_conditions": [
+    "CND-089",
+    "CND-091",
+    "CND-093",
+    "CND-094",
+    "CND-095",
+    "CND-096",
+    "CND-097",
+    "CND-098",
+    "CND-099",
+    "CND-100",
+    "CND-101",
+    "CND-102",
+    "CND-103",
+    "CND-104",
+    "CND-105",
+    "CND-106",
+    "CND-107",
+    "CND-108"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "hair loss with follicular casts",
+   "possible_conditions": [
+    "CND-092"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "halitosis",
+   "possible_conditions": [
+    "CND-060",
+    "CND-130",
+    "CND-162",
+    "CND-163"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "head shaking",
+   "possible_conditions": [
+    "CND-109"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "head/neck pain",
+   "possible_conditions": [
+    "CND-030"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "hind-limb weakness/ataxia",
+   "possible_conditions": [
+    "CND-014"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "hindlimb lameness",
+   "possible_conditions": [
+    "CND-010"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "hindlimb weakness/collapse after 5-15 min of intense excitement/exercise",
+   "possible_conditions": [
+    "CND-033"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "holding limb up briefly",
+   "possible_conditions": [
+    "CND-012"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "honking cough",
+   "possible_conditions": [
+    "CND-153"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "hunched posture",
+   "possible_conditions": [
+    "CND-014"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "hypercalcaemia signs (pu/pd)",
+   "possible_conditions": [
+    "CND-146"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "hypersalivation",
+   "possible_conditions": [
+    "CND-111"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "hypothermia",
+   "possible_conditions": [
+    "CND-158"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "intermittent skipping/hopping on a hind limb",
+   "possible_conditions": [
+    "CND-012"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "itchiness/swelling after manipulation",
+   "possible_conditions": [
+    "CND-148"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "itching",
+   "possible_conditions": [
+    "CND-089",
+    "CND-091",
+    "CND-093",
+    "CND-094",
+    "CND-095",
+    "CND-096",
+    "CND-097",
+    "CND-098",
+    "CND-099",
+    "CND-100",
+    "CND-101",
+    "CND-102",
+    "CND-103",
+    "CND-104",
+    "CND-105",
+    "CND-106",
+    "CND-107",
+    "CND-108"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "jaundice",
+   "possible_conditions": [
+    "CND-116"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "ketoacidosis signs (vomiting, collapse)",
+   "possible_conditions": [
+    "CND-085"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "knuckling",
+   "possible_conditions": [
+    "CND-014"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "lameness",
+   "possible_conditions": [
+    "CND-016",
+    "CND-017",
+    "CND-018",
+    "CND-019",
+    "CND-020",
+    "CND-021",
+    "CND-022",
+    "CND-023",
+    "CND-024",
+    "CND-110",
+    "CND-147",
+    "CND-149",
+    "CND-150",
+    "CND-151",
+    "CND-167"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "left basilar systolic murmur",
+   "possible_conditions": [
+    "CND-006"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "lens displaced",
+   "possible_conditions": [
+    "CND-064"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "lethargy",
+   "possible_conditions": [
+    "CND-032",
+    "CND-080",
+    "CND-081",
+    "CND-082",
+    "CND-085",
+    "CND-086",
+    "CND-088",
+    "CND-110",
+    "CND-115",
+    "CND-116",
+    "CND-130",
+    "CND-140",
+    "CND-145",
+    "CND-146",
+    "CND-147",
+    "CND-149",
+    "CND-150",
+    "CND-151",
+    "CND-167",
+    "CND-168"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "loss of conscious proprioception",
+   "possible_conditions": [
+    "CND-027"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "loss of waist",
+   "possible_conditions": [
+    "CND-161"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "lumps",
+   "possible_conditions": [
+    "CND-110",
+    "CND-147",
+    "CND-149",
+    "CND-150",
+    "CND-151"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "melena",
+   "possible_conditions": [
+    "CND-132"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "murmur",
+   "possible_conditions": [
+    "CND-003",
+    "CND-004",
+    "CND-007",
+    "CND-008",
+    "CND-009"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "muscle atrophy",
+   "possible_conditions": [
+    "CND-015"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "neck or back pain",
+   "possible_conditions": [
+    "CND-014"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "neck pain",
+   "possible_conditions": [
+    "CND-026",
+    "CND-032"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "neck/shoulder scratching (phantom scratching)",
+   "possible_conditions": [
+    "CND-030"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "neurological signs after meals (hepatic encephalopathy)",
+   "possible_conditions": [
+    "CND-118"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "neutropenia",
+   "possible_conditions": [
+    "CND-168"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "night blindness first",
+   "possible_conditions": [
+    "CND-061"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "no response to sound",
+   "possible_conditions": [
+    "CND-058"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "no signs unless exposed: ataxia, tremors, hypersalivation, mydriasis, coma after certain drugs",
+   "possible_conditions": [
+    "CND-160"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "no spinal pain",
+   "possible_conditions": [
+    "CND-027"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "noisy breathing",
+   "possible_conditions": [
+    "CND-039",
+    "CND-120",
+    "CND-154",
+    "CND-155",
+    "CND-156"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "noisy/stertorous breathing",
+   "possible_conditions": [
+    "CND-152"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "normal at rest",
+   "possible_conditions": [
+    "CND-033"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "nosebleed",
+   "possible_conditions": [
+    "CND-167"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "ocular discharge",
+   "possible_conditions": [
+    "CND-070",
+    "CND-072"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "ocular pain/squinting",
+   "possible_conditions": [
+    "CND-063"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "odour",
+   "possible_conditions": [
+    "CND-109"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "often none",
+   "possible_conditions": [
+    "CND-065"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "opaque/cloudy lens",
+   "possible_conditions": [
+    "CND-062"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "pain",
+   "possible_conditions": [
+    "CND-016",
+    "CND-017",
+    "CND-018",
+    "CND-019",
+    "CND-020",
+    "CND-021",
+    "CND-022",
+    "CND-023",
+    "CND-024",
+    "CND-109"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "pain on hip extension",
+   "possible_conditions": [
+    "CND-010"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "pain on hip manipulation",
+   "possible_conditions": [
+    "CND-015"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "painless enlarged peripheral lymph nodes",
+   "possible_conditions": [
+    "CND-146"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "pale gums",
+   "possible_conditions": [
+    "CND-111",
+    "CND-145",
+    "CND-167"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "pale or yellow gums",
+   "possible_conditions": [
+    "CND-140"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "pallor",
+   "possible_conditions": [
+    "CND-133",
+    "CND-134",
+    "CND-135",
+    "CND-136",
+    "CND-137",
+    "CND-138",
+    "CND-139",
+    "CND-141",
+    "CND-142",
+    "CND-143"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "panting",
+   "possible_conditions": [
+    "CND-084",
+    "CND-161"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "paralysis",
+   "possible_conditions": [
+    "CND-014"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "pathological fracture",
+   "possible_conditions": [
+    "CND-025"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "paw licking",
+   "possible_conditions": [
+    "CND-090"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "pawing at eye",
+   "possible_conditions": [
+    "CND-074"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "polyphagia",
+   "possible_conditions": [
+    "CND-084"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "polyphagia with weight loss",
+   "possible_conditions": [
+    "CND-085"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "polyuria/polydipsia",
+   "possible_conditions": [
+    "CND-081",
+    "CND-082",
+    "CND-084",
+    "CND-085",
+    "CND-086",
+    "CND-088",
+    "CND-122",
+    "CND-123",
+    "CND-124",
+    "CND-125",
+    "CND-126",
+    "CND-127",
+    "CND-128",
+    "CND-129",
+    "CND-130",
+    "CND-131"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "poor appetite",
+   "possible_conditions": [
+    "CND-130"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "pot-belly",
+   "possible_conditions": [
+    "CND-084"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "pre/post-ictal behaviour changes",
+   "possible_conditions": [
+    "CND-029"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "progressive ataxia",
+   "possible_conditions": [
+    "CND-047"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "progressive hind-limb ataxia and weakness",
+   "possible_conditions": [
+    "CND-027"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "progressive hind-limb lameness in a young small dog",
+   "possible_conditions": [
+    "CND-015"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "progressive lameness",
+   "possible_conditions": [
+    "CND-025"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "progressive tetraparesis",
+   "possible_conditions": [
+    "CND-026"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "progressive vision loss",
+   "possible_conditions": [
+    "CND-061"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "prolonged bleeding after surgery/trauma",
+   "possible_conditions": [
+    "CND-132"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "prolonged recovery",
+   "possible_conditions": [
+    "CND-158"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "prolonged straining without puppy",
+   "possible_conditions": [
+    "CND-164"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "pruritus (face, paws, axillae, ventrum)",
+   "possible_conditions": [
+    "CND-090"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "ptyalism",
+   "possible_conditions": [
+    "CND-118"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "rapid breathing",
+   "possible_conditions": [
+    "CND-111"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "recovery within 30 min",
+   "possible_conditions": [
+    "CND-033"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "recurrent infections",
+   "possible_conditions": [
+    "CND-089",
+    "CND-091",
+    "CND-093",
+    "CND-094",
+    "CND-095",
+    "CND-096",
+    "CND-097",
+    "CND-098",
+    "CND-099",
+    "CND-100",
+    "CND-101",
+    "CND-102",
+    "CND-103",
+    "CND-104",
+    "CND-105",
+    "CND-106",
+    "CND-107",
+    "CND-108",
+    "CND-133",
+    "CND-134",
+    "CND-135",
+    "CND-136",
+    "CND-137",
+    "CND-138",
+    "CND-139",
+    "CND-141",
+    "CND-142",
+    "CND-143",
+    "CND-144"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "recurrent otitis",
+   "possible_conditions": [
+    "CND-090"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "recurrent skin/ear infections",
+   "possible_conditions": [
+    "CND-080"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "red eye",
+   "possible_conditions": [
+    "CND-063",
+    "CND-074"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "red fleshy mass at medial canthus",
+   "possible_conditions": [
+    "CND-072"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "red painful eye",
+   "possible_conditions": [
+    "CND-064"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "redness",
+   "possible_conditions": [
+    "CND-066",
+    "CND-067",
+    "CND-068",
+    "CND-069",
+    "CND-071",
+    "CND-075",
+    "CND-076",
+    "CND-077",
+    "CND-078",
+    "CND-079"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "reduced activity",
+   "possible_conditions": [
+    "CND-016",
+    "CND-017",
+    "CND-018",
+    "CND-019",
+    "CND-020",
+    "CND-021",
+    "CND-022",
+    "CND-023",
+    "CND-024"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "reduced exercise tolerance",
+   "possible_conditions": [
+    "CND-010"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "reduced range of motion",
+   "possible_conditions": [
+    "CND-011"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "relapses",
+   "possible_conditions": [
+    "CND-032"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "reluctance to jump/stairs",
+   "possible_conditions": [
+    "CND-010"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "reluctance to move/jump",
+   "possible_conditions": [
+    "CND-014"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "respiratory distress in hot/humid weather",
+   "possible_conditions": [
+    "CND-153"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "restlessness",
+   "possible_conditions": [
+    "CND-111"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "retinal detachment/vision loss in severe cases",
+   "possible_conditions": [
+    "CND-065"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "scaling",
+   "possible_conditions": [
+    "CND-089",
+    "CND-091",
+    "CND-092",
+    "CND-093",
+    "CND-094",
+    "CND-095",
+    "CND-096",
+    "CND-097",
+    "CND-098",
+    "CND-099",
+    "CND-100",
+    "CND-101",
+    "CND-102",
+    "CND-103",
+    "CND-104",
+    "CND-105",
+    "CND-106",
+    "CND-107",
+    "CND-108"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "scoliosis",
+   "possible_conditions": [
+    "CND-030"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "scuffing paws",
+   "possible_conditions": [
+    "CND-027"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "secondary cataract",
+   "possible_conditions": [
+    "CND-061"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "secondary glaucoma",
+   "possible_conditions": [
+    "CND-064"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "secondary pyoderma",
+   "possible_conditions": [
+    "CND-092"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "secondary pyoderma/malassezia",
+   "possible_conditions": [
+    "CND-090"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "secondary uveitis/lens-induced inflammation",
+   "possible_conditions": [
+    "CND-062"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "seizures",
+   "possible_conditions": [
+    "CND-028",
+    "CND-031",
+    "CND-034",
+    "CND-035",
+    "CND-036",
+    "CND-037",
+    "CND-038",
+    "CND-040",
+    "CND-041",
+    "CND-042",
+    "CND-043",
+    "CND-044",
+    "CND-045",
+    "CND-046",
+    "CND-048",
+    "CND-049",
+    "CND-050",
+    "CND-051",
+    "CND-052",
+    "CND-053",
+    "CND-054",
+    "CND-055",
+    "CND-056",
+    "CND-057",
+    "CND-087",
+    "CND-118"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "sit with leg held out",
+   "possible_conditions": [
+    "CND-013"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "skin lump (variable appearance)",
+   "possible_conditions": [
+    "CND-148"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "skin thinning",
+   "possible_conditions": [
+    "CND-084"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "skin/mucosal lesions",
+   "possible_conditions": [
+    "CND-144"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "sleep apnoea",
+   "possible_conditions": [
+    "CND-152"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "sleeping through noise",
+   "possible_conditions": [
+    "CND-058"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "snoring",
+   "possible_conditions": [
+    "CND-152"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "soft-to-loud left apical systolic murmur",
+   "possible_conditions": [
+    "CND-001"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "squinting",
+   "possible_conditions": [
+    "CND-066",
+    "CND-067",
+    "CND-068",
+    "CND-069",
+    "CND-070",
+    "CND-071",
+    "CND-073",
+    "CND-074",
+    "CND-075",
+    "CND-076",
+    "CND-077",
+    "CND-078",
+    "CND-079"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "startle response",
+   "possible_conditions": [
+    "CND-058"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "stiff forelimb stride",
+   "possible_conditions": [
+    "CND-026"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "stiff gait",
+   "possible_conditions": [
+    "CND-011",
+    "CND-032"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "stiffness",
+   "possible_conditions": [
+    "CND-016",
+    "CND-017",
+    "CND-018",
+    "CND-019",
+    "CND-020",
+    "CND-021",
+    "CND-022",
+    "CND-023",
+    "CND-024"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "stifle swelling",
+   "possible_conditions": [
+    "CND-013"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "straining",
+   "possible_conditions": [
+    "CND-122",
+    "CND-123",
+    "CND-124",
+    "CND-125",
+    "CND-126",
+    "CND-127",
+    "CND-128",
+    "CND-129",
+    "CND-131"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "straining to urinate",
+   "possible_conditions": [
+    "CND-121"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "stunted growth",
+   "possible_conditions": [
+    "CND-118"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "sudden behaviour change",
+   "possible_conditions": [
+    "CND-165"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "sudden collapse",
+   "possible_conditions": [
+    "CND-145"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "sudden death",
+   "possible_conditions": [
+    "CND-005",
+    "CND-006"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "sudden death (arrhythmia)",
+   "possible_conditions": [
+    "CND-002"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "sudden hind-limb lameness",
+   "possible_conditions": [
+    "CND-012"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "symmetrical hair loss",
+   "possible_conditions": [
+    "CND-084"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "syncope",
+   "possible_conditions": [
+    "CND-001",
+    "CND-003",
+    "CND-004",
+    "CND-005",
+    "CND-006",
+    "CND-007",
+    "CND-008",
+    "CND-009"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "tachycardia",
+   "possible_conditions": [
+    "CND-140"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "tapetal hyper-reflectivity",
+   "possible_conditions": [
+    "CND-061"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "tartar",
+   "possible_conditions": [
+    "CND-060",
+    "CND-162",
+    "CND-163"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "tearing",
+   "possible_conditions": [
+    "CND-074"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "temperature >40.5c",
+   "possible_conditions": [
+    "CND-157"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "thick mucoid ocular discharge",
+   "possible_conditions": [
+    "CND-073"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "tooth loss",
+   "possible_conditions": [
+    "CND-162"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "trembling",
+   "possible_conditions": [
+    "CND-087"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "tremors",
+   "possible_conditions": [
+    "CND-028",
+    "CND-034",
+    "CND-035",
+    "CND-036",
+    "CND-037",
+    "CND-038",
+    "CND-040",
+    "CND-041",
+    "CND-042",
+    "CND-043",
+    "CND-044",
+    "CND-045",
+    "CND-046",
+    "CND-047",
+    "CND-048",
+    "CND-049",
+    "CND-050",
+    "CND-051",
+    "CND-052",
+    "CND-053",
+    "CND-054",
+    "CND-055",
+    "CND-056",
+    "CND-057"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "unproductive retching",
+   "possible_conditions": [
+    "CND-111"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "urate stones",
+   "possible_conditions": [
+    "CND-118"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "urethral obstruction (males: unable to pass urine)",
+   "possible_conditions": [
+    "CND-121"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "urinary retention/incontinence",
+   "possible_conditions": [
+    "CND-014"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "variable",
+   "possible_conditions": [
+    "CND-159",
+    "CND-166"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "ventricular arrhythmia",
+   "possible_conditions": [
+    "CND-005"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "vision loss",
+   "possible_conditions": [
+    "CND-047",
+    "CND-062",
+    "CND-063",
+    "CND-066",
+    "CND-067",
+    "CND-068",
+    "CND-069",
+    "CND-071",
+    "CND-075",
+    "CND-076",
+    "CND-077",
+    "CND-078",
+    "CND-079"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "visual deficits",
+   "possible_conditions": [
+    "CND-031"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "vocalising",
+   "possible_conditions": [
+    "CND-030"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "voluminous pale fatty stools",
+   "possible_conditions": [
+    "CND-113"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "vomiting",
+   "possible_conditions": [
+    "CND-059",
+    "CND-112",
+    "CND-114",
+    "CND-115",
+    "CND-116",
+    "CND-117",
+    "CND-118",
+    "CND-119",
+    "CND-122",
+    "CND-123",
+    "CND-124",
+    "CND-125",
+    "CND-126",
+    "CND-127",
+    "CND-128",
+    "CND-129",
+    "CND-130",
+    "CND-131",
+    "CND-157",
+    "CND-168"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "vomiting/diarrhoea",
+   "possible_conditions": [
+    "CND-083"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "waxing/waning lethargy",
+   "possible_conditions": [
+    "CND-083"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "weak/ineffective contractions",
+   "possible_conditions": [
+    "CND-164"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "weakness",
+   "possible_conditions": [
+    "CND-002",
+    "CND-028",
+    "CND-030",
+    "CND-034",
+    "CND-035",
+    "CND-036",
+    "CND-037",
+    "CND-038",
+    "CND-040",
+    "CND-041",
+    "CND-042",
+    "CND-043",
+    "CND-044",
+    "CND-045",
+    "CND-046",
+    "CND-048",
+    "CND-049",
+    "CND-050",
+    "CND-051",
+    "CND-052",
+    "CND-053",
+    "CND-054",
+    "CND-055",
+    "CND-056",
+    "CND-057",
+    "CND-083",
+    "CND-087",
+    "CND-140"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "weakness that resolves",
+   "possible_conditions": [
+    "CND-145"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "weight change",
+   "possible_conditions": [
+    "CND-081",
+    "CND-082",
+    "CND-086",
+    "CND-088"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "weight gain",
+   "possible_conditions": [
+    "CND-080"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "weight loss",
+   "possible_conditions": [
+    "CND-059",
+    "CND-083",
+    "CND-110",
+    "CND-112",
+    "CND-114",
+    "CND-117",
+    "CND-119",
+    "CND-122",
+    "CND-123",
+    "CND-124",
+    "CND-125",
+    "CND-126",
+    "CND-127",
+    "CND-128",
+    "CND-129",
+    "CND-130",
+    "CND-131",
+    "CND-146",
+    "CND-147",
+    "CND-149",
+    "CND-150",
+    "CND-151",
+    "CND-167"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "wobbly hind-limb gait",
+   "possible_conditions": [
+    "CND-026"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  },
+  {
+   "symptom": "worse with excitement/pulling",
+   "possible_conditions": [
+    "CND-153"
+   ],
+   "note": "Symptom is non-specific; list is possibilities only, not a diagnosis. Specialty-template conditions contribute only generic signs."
+  }
+ ],
+ "condition_to_diagnostic_tests": [
+  {
+   "condition_id": "CND-001",
+   "condition_name": "Mitral valve disease (degenerative)",
+   "diagnostic_tests": [
+    "cardiac auscultation",
+    "thoracic radiographs",
+    "echocardiography",
+    "NT-proBNP",
+    "blood pressure"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-002",
+   "condition_name": "Dilated cardiomyopathy",
+   "diagnostic_tests": [
+    "echocardiography",
+    "24-hour Holter ECG",
+    "NT-proBNP/troponin",
+    "genetic testing in some breeds"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-003",
+   "condition_name": "Juvenile dilated cardiomyopathy",
+   "diagnostic_tests": [
+    "auscultation",
+    "thoracic radiographs",
+    "echocardiography",
+    "ECG",
+    "blood pressure"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-004",
+   "condition_name": "Cardiomyopathy (type not specified in source)",
+   "diagnostic_tests": [
+    "auscultation",
+    "thoracic radiographs",
+    "echocardiography",
+    "ECG",
+    "blood pressure"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-005",
+   "condition_name": "Arrhythmogenic right ventricular cardiomyopathy",
+   "diagnostic_tests": [
+    "24-hour Holter ECG",
+    "echocardiography",
+    "genetic test (where available)"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-006",
+   "condition_name": "Subaortic (subvalvular aortic) stenosis",
+   "diagnostic_tests": [
+    "auscultation",
+    "echocardiography with Doppler gradient",
+    "ECG"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-007",
+   "condition_name": "Pulmonic stenosis",
+   "diagnostic_tests": [
+    "auscultation",
+    "thoracic radiographs",
+    "echocardiography",
+    "ECG",
+    "blood pressure"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-008",
+   "condition_name": "Ventricular septal defect",
+   "diagnostic_tests": [
+    "auscultation",
+    "thoracic radiographs",
+    "echocardiography",
+    "ECG",
+    "blood pressure"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-009",
+   "condition_name": "Heart murmur (cause to be determined)",
+   "diagnostic_tests": [
+    "auscultation",
+    "thoracic radiographs",
+    "echocardiography",
+    "ECG",
+    "blood pressure"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-010",
+   "condition_name": "Hip dysplasia",
+   "diagnostic_tests": [
+    "orthopedic exam (Ortolani/pain on extension)",
+    "hip radiographs (OFA or PennHIP)",
+    "gait analysis"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-011",
+   "condition_name": "Elbow dysplasia",
+   "diagnostic_tests": [
+    "orthopedic exam",
+    "elbow radiographs (OFA grading)",
+    "CT where available"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-012",
+   "condition_name": "Patellar luxation",
+   "diagnostic_tests": [
+    "orthopedic exam with patellar grading (I-IV)",
+    "radiographs for limb alignment"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-013",
+   "condition_name": "Cranial cruciate ligament disease / rupture",
+   "diagnostic_tests": [
+    "cranial drawer & tibial compression tests",
+    "stifle radiographs",
+    "sedated exam if painful"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-014",
+   "condition_name": "Intervertebral disc disease",
+   "diagnostic_tests": [
+    "neurological exam with deep-pain assessment",
+    "MRI or CT (CT myelography) for localisation",
+    "radiographs to exclude other causes"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-015",
+   "condition_name": "Legg-Calve-Perthes disease",
+   "diagnostic_tests": [
+    "orthopedic exam",
+    "pelvic radiographs"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-016",
+   "condition_name": "Osteochondritis dissecans",
+   "diagnostic_tests": [
+    "orthopedic exam",
+    "radiographs",
+    "CT/MRI as needed"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-017",
+   "condition_name": "Chondrodysplasia / skeletal dysplasia",
+   "diagnostic_tests": [
+    "orthopedic exam",
+    "radiographs",
+    "CT/MRI as needed"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-018",
+   "condition_name": "Hypertrophic osteodystrophy",
+   "diagnostic_tests": [
+    "orthopedic exam",
+    "radiographs",
+    "CT/MRI as needed"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-019",
+   "condition_name": "Craniomandibular osteopathy",
+   "diagnostic_tests": [
+    "orthopedic exam",
+    "radiographs",
+    "CT/MRI as needed"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-020",
+   "condition_name": "Premature closure of distal radial physis",
+   "diagnostic_tests": [
+    "orthopedic exam",
+    "radiographs",
+    "CT/MRI as needed"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-021",
+   "condition_name": "Limb fracture (fine-boned toy breeds)",
+   "diagnostic_tests": [
+    "orthopedic exam",
+    "radiographs",
+    "CT/MRI as needed"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-022",
+   "condition_name": "Hemivertebrae",
+   "diagnostic_tests": [
+    "orthopedic exam",
+    "radiographs",
+    "CT/MRI as needed"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-023",
+   "condition_name": "Osteoarthritis",
+   "diagnostic_tests": [
+    "orthopedic exam",
+    "radiographs",
+    "CT/MRI as needed"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-024",
+   "condition_name": "Exertional / working-related musculoskeletal injury",
+   "diagnostic_tests": [
+    "orthopedic exam",
+    "radiographs",
+    "CT/MRI as needed"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-025",
+   "condition_name": "Osteosarcoma",
+   "diagnostic_tests": [
+    "radiographs",
+    "thoracic imaging for staging",
+    "biopsy/cytology",
+    "ALP as prognostic marker"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-026",
+   "condition_name": "Cervical spondylomyelopathy (Wobbler syndrome)",
+   "diagnostic_tests": [
+    "neurological exam",
+    "MRI/CT myelography"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-027",
+   "condition_name": "Degenerative myelopathy",
+   "diagnostic_tests": [
+    "exclusion of compressive/other myelopathies (MRI)",
+    "SOD1 genotype supports diagnosis"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-028",
+   "condition_name": "Spinal dysraphism",
+   "diagnostic_tests": [
+    "neurological exam",
+    "bloodwork",
+    "MRI/CT",
+    "CSF",
+    "genetic tests where available"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-029",
+   "condition_name": "Epilepsy (idiopathic)",
+   "diagnostic_tests": [
+    "exclude extracranial causes (bloodwork, bile acids, glucose, toxins)",
+    "MRI + CSF",
+    "seizure diary"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-030",
+   "condition_name": "Syringomyelia / Chiari-like malformation",
+   "diagnostic_tests": [
+    "MRI of brain and cervical spine"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-031",
+   "condition_name": "Pug dog encephalitis",
+   "diagnostic_tests": [
+    "MRI",
+    "CSF analysis",
+    "exclude infectious causes"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-032",
+   "condition_name": "Steroid-responsive meningitis-arteritis",
+   "diagnostic_tests": [
+    "CSF analysis (neutrophilic pleocytosis)",
+    "acute-phase proteins",
+    "exclude infection"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-033",
+   "condition_name": "Exercise-induced collapse",
+   "diagnostic_tests": [
+    "DNM1 DNA test",
+    "exclude cardiac/metabolic causes"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-034",
+   "condition_name": "Necrotizing myelopathy",
+   "diagnostic_tests": [
+    "neurological exam",
+    "bloodwork",
+    "MRI/CT",
+    "CSF",
+    "genetic tests where available"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-035",
+   "condition_name": "Polyneuropathy",
+   "diagnostic_tests": [
+    "neurological exam",
+    "bloodwork",
+    "MRI/CT",
+    "CSF",
+    "genetic tests where available"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-036",
+   "condition_name": "Leonberger polyneuropathy",
+   "diagnostic_tests": [
+    "neurological exam",
+    "bloodwork",
+    "MRI/CT",
+    "CSF",
+    "genetic tests where available"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-037",
+   "condition_name": "Inherited demyelinating neuropathy",
+   "diagnostic_tests": [
+    "neurological exam",
+    "bloodwork",
+    "MRI/CT",
+    "CSF",
+    "genetic tests where available"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-038",
+   "condition_name": "Juvenile laryngeal paralysis & polyneuropathy",
+   "diagnostic_tests": [
+    "neurological exam",
+    "bloodwork",
+    "MRI/CT",
+    "CSF",
+    "genetic tests where available"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-039",
+   "condition_name": "Laryngeal paralysis",
+   "diagnostic_tests": [
+    "thoracic radiographs",
+    "airway exam",
+    "endoscopy",
+    "CT"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-040",
+   "condition_name": "Spongiform leukoencephalomyelopathy",
+   "diagnostic_tests": [
+    "neurological exam",
+    "bloodwork",
+    "MRI/CT",
+    "CSF",
+    "genetic tests where available"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-041",
+   "condition_name": "Canine epileptoid cramping syndrome",
+   "diagnostic_tests": [
+    "neurological exam",
+    "bloodwork",
+    "MRI/CT",
+    "CSF",
+    "genetic tests where available"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-042",
+   "condition_name": "Scottie cramp",
+   "diagnostic_tests": [
+    "neurological exam",
+    "bloodwork",
+    "MRI/CT",
+    "CSF",
+    "genetic tests where available"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-043",
+   "condition_name": "Episodic falling",
+   "diagnostic_tests": [
+    "neurological exam",
+    "bloodwork",
+    "MRI/CT",
+    "CSF",
+    "genetic tests where available"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-044",
+   "condition_name": "White dog shaker syndrome",
+   "diagnostic_tests": [
+    "neurological exam",
+    "bloodwork",
+    "MRI/CT",
+    "CSF",
+    "genetic tests where available"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-045",
+   "condition_name": "Myasthenia gravis",
+   "diagnostic_tests": [
+    "neurological exam",
+    "bloodwork",
+    "MRI/CT",
+    "CSF",
+    "genetic tests where available"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-046",
+   "condition_name": "Muscular dystrophy",
+   "diagnostic_tests": [
+    "neurological exam",
+    "bloodwork",
+    "MRI/CT",
+    "CSF",
+    "genetic tests where available"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-047",
+   "condition_name": "GM1 gangliosidosis",
+   "diagnostic_tests": [
+    "enzyme assay/DNA test",
+    "MRI"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-048",
+   "condition_name": "GM2 gangliosidosis",
+   "diagnostic_tests": [
+    "neurological exam",
+    "bloodwork",
+    "MRI/CT",
+    "CSF",
+    "genetic tests where available"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-049",
+   "condition_name": "Globoid cell leukodystrophy (Krabbe)",
+   "diagnostic_tests": [
+    "neurological exam",
+    "bloodwork",
+    "MRI/CT",
+    "CSF",
+    "genetic tests where available"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-050",
+   "condition_name": "Neuronal ceroid lipofuscinosis",
+   "diagnostic_tests": [
+    "neurological exam",
+    "bloodwork",
+    "MRI/CT",
+    "CSF",
+    "genetic tests where available"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-051",
+   "condition_name": "Mucopolysaccharidosis",
+   "diagnostic_tests": [
+    "neurological exam",
+    "bloodwork",
+    "MRI/CT",
+    "CSF",
+    "genetic tests where available"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-052",
+   "condition_name": "L-2-hydroxyglutaric aciduria",
+   "diagnostic_tests": [
+    "neurological exam",
+    "bloodwork",
+    "MRI/CT",
+    "CSF",
+    "genetic tests where available"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-053",
+   "condition_name": "Axonal dystrophy",
+   "diagnostic_tests": [
+    "neurological exam",
+    "bloodwork",
+    "MRI/CT",
+    "CSF",
+    "genetic tests where available"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-054",
+   "condition_name": "Cerebellar ataxia",
+   "diagnostic_tests": [
+    "neurological exam",
+    "bloodwork",
+    "MRI/CT",
+    "CSF",
+    "genetic tests where available"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-055",
+   "condition_name": "Cerebellar abiotrophy",
+   "diagnostic_tests": [
+    "neurological exam",
+    "bloodwork",
+    "MRI/CT",
+    "CSF",
+    "genetic tests where available"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-056",
+   "condition_name": "Hydrocephalus",
+   "diagnostic_tests": [
+    "neurological exam",
+    "bloodwork",
+    "MRI/CT",
+    "CSF",
+    "genetic tests where available"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-057",
+   "condition_name": "Open fontanelle",
+   "diagnostic_tests": [
+    "neurological exam",
+    "bloodwork",
+    "MRI/CT",
+    "CSF",
+    "genetic tests where available"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-058",
+   "condition_name": "Congenital / hereditary deafness",
+   "diagnostic_tests": [
+    "BAER test (gold standard)"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-059",
+   "condition_name": "Splenic torsion",
+   "diagnostic_tests": [
+    "faecal tests",
+    "bloodwork",
+    "imaging",
+    "endoscopy/biopsy"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-060",
+   "condition_name": "Cleft palate",
+   "diagnostic_tests": [
+    "oral exam",
+    "dental radiographs"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-061",
+   "condition_name": "Progressive retinal atrophy",
+   "diagnostic_tests": [
+    "dilated fundus exam",
+    "ERG",
+    "DNA test for known forms",
+    "CAER/ECVO eye exam"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-062",
+   "condition_name": "Cataract",
+   "diagnostic_tests": [
+    "ophthalmic exam",
+    "ocular ultrasound",
+    "ERG pre-surgery",
+    "diabetes screening"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-063",
+   "condition_name": "Glaucoma",
+   "diagnostic_tests": [
+    "tonometry",
+    "gonioscopy",
+    "fundus exam"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-064",
+   "condition_name": "Primary lens luxation",
+   "diagnostic_tests": [
+    "ophthalmic exam",
+    "tonometry",
+    "DNA test (ADAMTS17)"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-065",
+   "condition_name": "Collie eye anomaly",
+   "diagnostic_tests": [
+    "dilated fundus exam at 6-8 weeks",
+    "DNA test"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-066",
+   "condition_name": "Retinal dysplasia",
+   "diagnostic_tests": [
+    "ophthalmic exam",
+    "tonometry",
+    "Schirmer",
+    "fluorescein",
+    "ECVO/CAER eye exam"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-067",
+   "condition_name": "Persistent pupillary membranes",
+   "diagnostic_tests": [
+    "ophthalmic exam",
+    "tonometry",
+    "Schirmer",
+    "fluorescein",
+    "ECVO/CAER eye exam"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-068",
+   "condition_name": "Congenital stationary night blindness",
+   "diagnostic_tests": [
+    "ophthalmic exam",
+    "tonometry",
+    "Schirmer",
+    "fluorescein",
+    "ECVO/CAER eye exam"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-069",
+   "condition_name": "Distichiasis",
+   "diagnostic_tests": [
+    "ophthalmic exam",
+    "tonometry",
+    "Schirmer",
+    "fluorescein",
+    "ECVO/CAER eye exam"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-070",
+   "condition_name": "Entropion",
+   "diagnostic_tests": [
+    "ophthalmic exam",
+    "fluorescein stain"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-071",
+   "condition_name": "Ectropion",
+   "diagnostic_tests": [
+    "ophthalmic exam",
+    "tonometry",
+    "Schirmer",
+    "fluorescein",
+    "ECVO/CAER eye exam"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-072",
+   "condition_name": "Cherry eye (third-eyelid gland prolapse)",
+   "diagnostic_tests": [
+    "ophthalmic exam",
+    "Schirmer test"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-073",
+   "condition_name": "Keratoconjunctivitis sicca (dry eye)",
+   "diagnostic_tests": [
+    "Schirmer tear test",
+    "fluorescein stain"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-074",
+   "condition_name": "Corneal ulcer",
+   "diagnostic_tests": [
+    "fluorescein stain",
+    "culture if refractory"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-075",
+   "condition_name": "Corneal dystrophy",
+   "diagnostic_tests": [
+    "ophthalmic exam",
+    "tonometry",
+    "Schirmer",
+    "fluorescein",
+    "ECVO/CAER eye exam"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-076",
+   "condition_name": "Pannus (chronic superficial keratitis)",
+   "diagnostic_tests": [
+    "ophthalmic exam",
+    "tonometry",
+    "Schirmer",
+    "fluorescein",
+    "ECVO/CAER eye exam"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-077",
+   "condition_name": "Ocular melanosis",
+   "diagnostic_tests": [
+    "ophthalmic exam",
+    "tonometry",
+    "Schirmer",
+    "fluorescein",
+    "ECVO/CAER eye exam"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-078",
+   "condition_name": "Ocular defects (unspecified in source)",
+   "diagnostic_tests": [
+    "ophthalmic exam",
+    "tonometry",
+    "Schirmer",
+    "fluorescein",
+    "ECVO/CAER eye exam"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-079",
+   "condition_name": "Epiphora / tear staining",
+   "diagnostic_tests": [
+    "ophthalmic exam",
+    "tonometry",
+    "Schirmer",
+    "fluorescein",
+    "ECVO/CAER eye exam"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-080",
+   "condition_name": "Hypothyroidism",
+   "diagnostic_tests": [
+    "total T4 + free T4 by equilibrium dialysis + cTSH",
+    "rule out non-thyroidal illness",
+    "thyroglobulin autoantibodies"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-081",
+   "condition_name": "Autoimmune (lymphocytic) thyroiditis",
+   "diagnostic_tests": [
+    "endocrine panel",
+    "urinalysis",
+    "imaging"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-082",
+   "condition_name": "Congenital hypothyroidism",
+   "diagnostic_tests": [
+    "endocrine panel",
+    "urinalysis",
+    "imaging"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-083",
+   "condition_name": "Hypoadrenocorticism (Addison's disease)",
+   "diagnostic_tests": [
+    "basal cortisol then ACTH stimulation test",
+    "electrolytes (Na:K ratio)",
+    "ECG"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-084",
+   "condition_name": "Hyperadrenocorticism (Cushing's)",
+   "diagnostic_tests": [
+    "screen only when clinical signs present: ACTH stimulation or LDDST",
+    "urine cortisol:creatinine",
+    "abdominal ultrasound",
+    "discrimination tests"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-085",
+   "condition_name": "Diabetes mellitus",
+   "diagnostic_tests": [
+    "persistent hyperglycaemia + glucosuria",
+    "fructosamine",
+    "urine culture",
+    "screen for concurrent disease"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-086",
+   "condition_name": "Primary hyperparathyroidism",
+   "diagnostic_tests": [
+    "endocrine panel",
+    "urinalysis",
+    "imaging"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-087",
+   "condition_name": "Hypoglycemia (toy / juvenile)",
+   "diagnostic_tests": [
+    "blood glucose",
+    "exclude shunt/sepsis/insulinoma"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-088",
+   "condition_name": "Hyperlipidemia",
+   "diagnostic_tests": [
+    "endocrine panel",
+    "urinalysis",
+    "imaging"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-089",
+   "condition_name": "Alopecia X",
+   "diagnostic_tests": [
+    "skin cytology/scrape",
+    "trichogram",
+    "biopsy",
+    "culture"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-090",
+   "condition_name": "Atopic dermatitis / environmental allergy",
+   "diagnostic_tests": [
+    "exclude parasites (flea control, scrapes)",
+    "elimination diet trial",
+    "cytology",
+    "allergy testing for immunotherapy selection (not for diagnosis)"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-091",
+   "condition_name": "Flea allergy dermatitis",
+   "diagnostic_tests": [
+    "skin cytology/scrape",
+    "trichogram",
+    "biopsy",
+    "culture"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-092",
+   "condition_name": "Sebaceous adenitis",
+   "diagnostic_tests": [
+    "skin biopsy",
+    "exclude demodicosis/endocrine disease"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-093",
+   "condition_name": "Zinc-responsive dermatosis",
+   "diagnostic_tests": [
+    "skin cytology/scrape",
+    "trichogram",
+    "biopsy",
+    "culture"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-094",
+   "condition_name": "Familial canine dermatomyositis",
+   "diagnostic_tests": [
+    "skin cytology/scrape",
+    "trichogram",
+    "biopsy",
+    "culture"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-095",
+   "condition_name": "Pemphigus foliaceus",
+   "diagnostic_tests": [
+    "skin cytology/scrape",
+    "trichogram",
+    "biopsy",
+    "culture"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-096",
+   "condition_name": "Discoid lupus erythematosus",
+   "diagnostic_tests": [
+    "skin cytology/scrape",
+    "trichogram",
+    "biopsy",
+    "culture"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-097",
+   "condition_name": "Uveodermatologic (VKH-like) syndrome",
+   "diagnostic_tests": [
+    "skin cytology/scrape",
+    "trichogram",
+    "biopsy",
+    "culture"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-098",
+   "condition_name": "Lethal acrodermatitis",
+   "diagnostic_tests": [
+    "skin cytology/scrape",
+    "trichogram",
+    "biopsy",
+    "culture"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-099",
+   "condition_name": "Cutaneous mucinosis",
+   "diagnostic_tests": [
+    "skin cytology/scrape",
+    "trichogram",
+    "biopsy",
+    "culture"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-100",
+   "condition_name": "Skin-fold dermatitis / pyoderma",
+   "diagnostic_tests": [
+    "skin cytology/scrape",
+    "trichogram",
+    "biopsy",
+    "culture"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-101",
+   "condition_name": "Schnauzer comedo syndrome",
+   "diagnostic_tests": [
+    "skin cytology/scrape",
+    "trichogram",
+    "biopsy",
+    "culture"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-102",
+   "condition_name": "Follicular dermatitis",
+   "diagnostic_tests": [
+    "skin cytology/scrape",
+    "trichogram",
+    "biopsy",
+    "culture"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-103",
+   "condition_name": "Digital hyperkeratosis",
+   "diagnostic_tests": [
+    "skin cytology/scrape",
+    "trichogram",
+    "biopsy",
+    "culture"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-104",
+   "condition_name": "Dermoid sinus",
+   "diagnostic_tests": [
+    "skin cytology/scrape",
+    "trichogram",
+    "biopsy",
+    "culture"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-105",
+   "condition_name": "Skin infection under corded coat",
+   "diagnostic_tests": [
+    "skin cytology/scrape",
+    "trichogram",
+    "biopsy",
+    "culture"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-106",
+   "condition_name": "Mange (demodectic / sarcoptic)",
+   "diagnostic_tests": [
+    "skin cytology/scrape",
+    "trichogram",
+    "biopsy",
+    "culture"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-107",
+   "condition_name": "Sebaceous cysts",
+   "diagnostic_tests": [
+    "skin cytology/scrape",
+    "trichogram",
+    "biopsy",
+    "culture"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-108",
+   "condition_name": "Paw-pad corns",
+   "diagnostic_tests": [
+    "skin cytology/scrape",
+    "trichogram",
+    "biopsy",
+    "culture"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-109",
+   "condition_name": "Otitis externa",
+   "diagnostic_tests": [
+    "otoscopy",
+    "ear cytology",
+    "culture if refractory",
+    "look for primary cause (allergy, endocrine, foreign body)"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-110",
+   "condition_name": "Hair follicle tumors",
+   "diagnostic_tests": [
+    "cytology/biopsy",
+    "staging imaging",
+    "bloodwork"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-111",
+   "condition_name": "Gastric dilatation-volvulus",
+   "diagnostic_tests": [
+    "clinical signs + abdominal radiograph (right lateral)",
+    "ECG for arrhythmias",
+    "lactate/bloodwork"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-112",
+   "condition_name": "Protein-losing enteropathy / nephropathy",
+   "diagnostic_tests": [
+    "faecal tests",
+    "bloodwork",
+    "imaging",
+    "endoscopy/biopsy"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-113",
+   "condition_name": "Exocrine pancreatic insufficiency",
+   "diagnostic_tests": [
+    "serum trypsin-like immunoreactivity (cTLI)",
+    "cobalamin/folate"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-114",
+   "condition_name": "Immunoproliferative small intestinal disease",
+   "diagnostic_tests": [
+    "faecal tests",
+    "bloodwork",
+    "imaging",
+    "endoscopy/biopsy"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-115",
+   "condition_name": "Pancreatitis",
+   "diagnostic_tests": [
+    "species-specific canine pancreatic lipase (cPLI/Spec cPL)",
+    "abdominal ultrasound",
+    "exclude obstruction"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-116",
+   "condition_name": "Gallbladder mucocele",
+   "diagnostic_tests": [
+    "abdominal ultrasound (kiwi-fruit pattern)",
+    "liver enzymes/bilirubin",
+    "screen endocrine disease (hyperadrenocorticism, hypothyroidism)"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-117",
+   "condition_name": "Perianal fistula",
+   "diagnostic_tests": [
+    "faecal tests",
+    "bloodwork",
+    "imaging",
+    "endoscopy/biopsy"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-118",
+   "condition_name": "Portosystemic shunt",
+   "diagnostic_tests": [
+    "fasting & post-prandial bile acids",
+    "ammonia",
+    "ultrasound",
+    "CT angiography"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-119",
+   "condition_name": "Copper-associated hepatopathy",
+   "diagnostic_tests": [
+    "faecal tests",
+    "bloodwork",
+    "imaging",
+    "endoscopy/biopsy"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-120",
+   "condition_name": "Chylothorax",
+   "diagnostic_tests": [
+    "thoracic radiographs",
+    "airway exam",
+    "endoscopy",
+    "CT"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-121",
+   "condition_name": "Urolithiasis (urate / oxalate / other stones)",
+   "diagnostic_tests": [
+    "urinalysis",
+    "urine culture",
+    "abdominal radiography/ultrasound",
+    "stone analysis"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-122",
+   "condition_name": "Cystinuria",
+   "diagnostic_tests": [
+    "urinalysis",
+    "UPC",
+    "SDMA/creatinine",
+    "imaging",
+    "blood pressure"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-123",
+   "condition_name": "Hereditary nephritis",
+   "diagnostic_tests": [
+    "urinalysis",
+    "UPC",
+    "SDMA/creatinine",
+    "imaging",
+    "blood pressure"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-124",
+   "condition_name": "Samoyed hereditary glomerulopathy",
+   "diagnostic_tests": [
+    "urinalysis",
+    "UPC",
+    "SDMA/creatinine",
+    "imaging",
+    "blood pressure"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-125",
+   "condition_name": "Fanconi syndrome",
+   "diagnostic_tests": [
+    "urinalysis",
+    "UPC",
+    "SDMA/creatinine",
+    "imaging",
+    "blood pressure"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-126",
+   "condition_name": "Polycystic kidney disease",
+   "diagnostic_tests": [
+    "urinalysis",
+    "UPC",
+    "SDMA/creatinine",
+    "imaging",
+    "blood pressure"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-127",
+   "condition_name": "Renal amyloidosis",
+   "diagnostic_tests": [
+    "urinalysis",
+    "UPC",
+    "SDMA/creatinine",
+    "imaging",
+    "blood pressure"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-128",
+   "condition_name": "Shar-Pei fever / familial amyloidosis",
+   "diagnostic_tests": [
+    "urinalysis",
+    "UPC",
+    "SDMA/creatinine",
+    "imaging",
+    "blood pressure"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-129",
+   "condition_name": "Renal dysplasia / juvenile renal disease",
+   "diagnostic_tests": [
+    "urinalysis",
+    "UPC",
+    "SDMA/creatinine",
+    "imaging",
+    "blood pressure"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-130",
+   "condition_name": "Chronic kidney disease",
+   "diagnostic_tests": [
+    "IRIS staging: creatinine/SDMA, urine specific gravity, UPC, blood pressure",
+    "ultrasound"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-131",
+   "condition_name": "Urinary incontinence",
+   "diagnostic_tests": [
+    "urinalysis",
+    "UPC",
+    "SDMA/creatinine",
+    "imaging",
+    "blood pressure"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-132",
+   "condition_name": "von Willebrand disease",
+   "diagnostic_tests": [
+    "vWF antigen assay",
+    "DNA test for some breeds",
+    "buccal mucosal bleeding time",
+    "coagulation panel"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-133",
+   "condition_name": "Hemophilia B",
+   "diagnostic_tests": [
+    "CBC/smear",
+    "coagulation panel",
+    "specific assays or DNA tests"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-134",
+   "condition_name": "Factor VII deficiency",
+   "diagnostic_tests": [
+    "CBC/smear",
+    "coagulation panel",
+    "specific assays or DNA tests"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-135",
+   "condition_name": "Factor XI deficiency",
+   "diagnostic_tests": [
+    "CBC/smear",
+    "coagulation panel",
+    "specific assays or DNA tests"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-136",
+   "condition_name": "Glanzmann's thrombasthenia",
+   "diagnostic_tests": [
+    "CBC/smear",
+    "coagulation panel",
+    "specific assays or DNA tests"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-137",
+   "condition_name": "Platelet function disorder",
+   "diagnostic_tests": [
+    "CBC/smear",
+    "coagulation panel",
+    "specific assays or DNA tests"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-138",
+   "condition_name": "Pyruvate kinase deficiency",
+   "diagnostic_tests": [
+    "CBC/smear",
+    "coagulation panel",
+    "specific assays or DNA tests"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-139",
+   "condition_name": "Phosphofructokinase deficiency",
+   "diagnostic_tests": [
+    "CBC/smear",
+    "coagulation panel",
+    "specific assays or DNA tests"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-140",
+   "condition_name": "Immune-mediated hemolytic anemia",
+   "diagnostic_tests": [
+    "CBC with blood smear (spherocytes)",
+    "Coombs/saline agglutination",
+    "screen for triggers (infectious, neoplastic)"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-141",
+   "condition_name": "Cyclic neutropenia",
+   "diagnostic_tests": [
+    "CBC/smear",
+    "coagulation panel",
+    "specific assays or DNA tests"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-142",
+   "condition_name": "Leukocyte adhesion deficiency",
+   "diagnostic_tests": [
+    "CBC/smear",
+    "coagulation panel",
+    "specific assays or DNA tests"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-143",
+   "condition_name": "Trapped neutrophil syndrome",
+   "diagnostic_tests": [
+    "CBC/smear",
+    "coagulation panel",
+    "specific assays or DNA tests"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-144",
+   "condition_name": "Autoimmune disorders (unspecified)",
+   "diagnostic_tests": [
+    "bloodwork",
+    "biopsy",
+    "serology"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-145",
+   "condition_name": "Hemangiosarcoma",
+   "diagnostic_tests": [
+    "abdominal/cardiac ultrasound",
+    "thoracic radiographs",
+    "PCV/TS",
+    "coagulation panel",
+    "cytology/histopathology"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-146",
+   "condition_name": "Lymphoma",
+   "diagnostic_tests": [
+    "lymph node cytology/flow cytometry/PARR",
+    "staging (bloodwork, imaging)",
+    "bone marrow when indicated"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-147",
+   "condition_name": "Histiocytic sarcoma",
+   "diagnostic_tests": [
+    "cytology/biopsy",
+    "staging imaging",
+    "bloodwork"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-148",
+   "condition_name": "Mast cell tumor",
+   "diagnostic_tests": [
+    "fine-needle aspirate cytology",
+    "histopathology grading",
+    "staging"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-149",
+   "condition_name": "Transitional cell carcinoma (bladder)",
+   "diagnostic_tests": [
+    "cytology/biopsy",
+    "staging imaging",
+    "bloodwork"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-150",
+   "condition_name": "Squamous cell carcinoma (digit)",
+   "diagnostic_tests": [
+    "cytology/biopsy",
+    "staging imaging",
+    "bloodwork"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-151",
+   "condition_name": "Gastric carcinoma",
+   "diagnostic_tests": [
+    "cytology/biopsy",
+    "staging imaging",
+    "bloodwork"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-152",
+   "condition_name": "Brachycephalic obstructive airway syndrome",
+   "diagnostic_tests": [
+    "airway exam under sedation/anaesthesia",
+    "BOAS functional grading",
+    "laryngeal assessment",
+    "CT/endoscopy"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-153",
+   "condition_name": "Tracheal collapse",
+   "diagnostic_tests": [
+    "fluoroscopy",
+    "thoracic/cervical radiographs",
+    "tracheobronchoscopy"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-154",
+   "condition_name": "Idiopathic pulmonary fibrosis",
+   "diagnostic_tests": [
+    "thoracic radiographs",
+    "airway exam",
+    "endoscopy",
+    "CT"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-155",
+   "condition_name": "Primary ciliary dyskinesia",
+   "diagnostic_tests": [
+    "thoracic radiographs",
+    "airway exam",
+    "endoscopy",
+    "CT"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-156",
+   "condition_name": "Pneumonia",
+   "diagnostic_tests": [
+    "thoracic radiographs",
+    "airway exam",
+    "endoscopy",
+    "CT"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-157",
+   "condition_name": "Heat-related illness",
+   "diagnostic_tests": [
+    "rectal temperature",
+    "bloodwork incl. coagulation",
+    "lactate"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-158",
+   "condition_name": "Breed-associated anesthetic sensitivity",
+   "diagnostic_tests": [
+    "pre-anaesthetic exam",
+    "lean body condition assessment",
+    "bloodwork"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-159",
+   "condition_name": "Hypothermia risk (low body fat)",
+   "diagnostic_tests": [
+    "clinical exam"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-160",
+   "condition_name": "MDR1 (ABCB1) drug sensitivity",
+   "diagnostic_tests": [
+    "MDR1 (ABCB1-1Δ) genotyping"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-161",
+   "condition_name": "Obesity",
+   "diagnostic_tests": [
+    "9-point BCS + muscle condition score",
+    "weight trends",
+    "rule out hypothyroidism/Cushing if poorly explained"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-162",
+   "condition_name": "Dental / periodontal disease",
+   "diagnostic_tests": [
+    "conscious oral exam",
+    "dental radiographs under anaesthesia",
+    "full oral assessment"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-163",
+   "condition_name": "Dental crowding / retained deciduous teeth",
+   "diagnostic_tests": [
+    "oral exam",
+    "dental radiographs"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-164",
+   "condition_name": "Dystocia",
+   "diagnostic_tests": [
+    "obstetric exam",
+    "radiographs/ultrasound for fetal viability"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-165",
+   "condition_name": "Idiopathic aggression ('rage syndrome'; contested)",
+   "diagnostic_tests": [
+    "exclude medical/neurological causes",
+    "behavioural history"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-166",
+   "condition_name": "Injury from dominant / aggressive interactions",
+   "diagnostic_tests": [
+    "clinical exam"
+   ],
+   "detail_level": "specialty_template"
+  },
+  {
+   "condition_id": "CND-167",
+   "condition_name": "Tick-borne disease (e.g. ehrlichiosis, babesiosis)",
+   "diagnostic_tests": [
+    "CBC (thrombocytopenia/anaemia)",
+    "blood smear",
+    "SNAP/PCR/serology for Ehrlichia, Babesia, Anaplasma, Hepatozoon"
+   ],
+   "detail_level": "curated_condition_specific"
+  },
+  {
+   "condition_id": "CND-168",
+   "condition_name": "Canine parvovirus enteritis",
+   "diagnostic_tests": [
+    "faecal antigen/PCR",
+    "CBC"
+   ],
+   "detail_level": "curated_condition_specific"
+  }
+ ],
+ "diagnostic_findings_to_possible_treatment_categories": [
+  {
+   "finding": "Elevated fasting/post-prandial bile acids",
+   "possible_condition_ids": [
+    "CND-118"
+   ],
+   "possible_condition_names": [
+    "Portosystemic shunt"
+   ],
+   "possible_treatment_categories": "Investigate for portosystemic shunt/liver dysfunction; imaging to localise; medical stabilisation vs surgical attenuation",
+   "caution": "Finding supports but does not establish a diagnosis; interpret with clinical signs."
+  },
+  {
+   "finding": "Low serum Na:K ratio with compatible signs",
+   "possible_condition_ids": [
+    "CND-083"
+   ],
+   "possible_condition_names": [
+    "Hypoadrenocorticism (Addison's disease)"
+   ],
+   "possible_treatment_categories": "ACTH stimulation to confirm; crisis fluid therapy then hormone replacement",
+   "caution": "Finding supports but does not establish a diagnosis; interpret with clinical signs."
+  },
+  {
+   "finding": "Persistent hyperglycaemia with glucosuria",
+   "possible_condition_ids": [
+    "CND-085"
+   ],
+   "possible_condition_names": [
+    "Diabetes mellitus"
+   ],
+   "possible_treatment_categories": "Insulin therapy and diet; screen for concurrent disease",
+   "caution": "Finding supports but does not establish a diagnosis; interpret with clinical signs."
+  },
+  {
+   "finding": "Reduced Schirmer tear test values",
+   "possible_condition_ids": [
+    "CND-073"
+   ],
+   "possible_condition_names": [
+    "Keratoconjunctivitis sicca (dry eye)"
+   ],
+   "possible_treatment_categories": "Immunomodulatory eye drops and lubricants",
+   "caution": "Finding supports but does not establish a diagnosis; interpret with clinical signs."
+  },
+  {
+   "finding": "Raised intraocular pressure on tonometry",
+   "possible_condition_ids": [
+    "CND-063"
+   ],
+   "possible_condition_names": [
+    "Glaucoma"
+   ],
+   "possible_treatment_categories": "Emergency ocular hypotensive therapy; referral",
+   "caution": "Finding supports but does not establish a diagnosis; interpret with clinical signs."
+  },
+  {
+   "finding": "Low cTLI with weight loss and fatty stools",
+   "possible_condition_ids": [
+    "CND-113"
+   ],
+   "possible_condition_names": [
+    "Exocrine pancreatic insufficiency"
+   ],
+   "possible_treatment_categories": "Enzyme replacement, cobalamin supplementation, diet",
+   "caution": "Finding supports but does not establish a diagnosis; interpret with clinical signs."
+  },
+  {
+   "finding": "Elevated Spec cPL / compatible ultrasound",
+   "possible_condition_ids": [
+    "CND-115"
+   ],
+   "possible_condition_names": [
+    "Pancreatitis"
+   ],
+   "possible_treatment_categories": "Supportive care, analgesia, low-fat diet",
+   "caution": "Finding supports but does not establish a diagnosis; interpret with clinical signs."
+  },
+  {
+   "finding": "Gallbladder \"kiwi-fruit\" ultrasound pattern",
+   "possible_condition_ids": [
+    "CND-116"
+   ],
+   "possible_condition_names": [
+    "Gallbladder mucocele"
+   ],
+   "possible_treatment_categories": "Surgical vs medical management; endocrine work-up",
+   "caution": "Finding supports but does not establish a diagnosis; interpret with clinical signs."
+  },
+  {
+   "finding": "Spherocytes/autoagglutination with anaemia",
+   "possible_condition_ids": [
+    "CND-140"
+   ],
+   "possible_condition_names": [
+    "Immune-mediated hemolytic anemia"
+   ],
+   "possible_treatment_categories": "Immunosuppression and antithrombotic support",
+   "caution": "Finding supports but does not establish a diagnosis; interpret with clinical signs."
+  },
+  {
+   "finding": "Decreased free T4 with high TSH and compatible signs",
+   "possible_condition_ids": [
+    "CND-080"
+   ],
+   "possible_condition_names": [
+    "Hypothyroidism"
+   ],
+   "possible_treatment_categories": "Thyroid hormone replacement; rule out non-thyroidal illness",
+   "caution": "Finding supports but does not establish a diagnosis; interpret with clinical signs."
+  },
+  {
+   "finding": "Post-ACTH or LDDST abnormal with compatible signs",
+   "possible_condition_ids": [
+    "CND-084"
+   ],
+   "possible_condition_names": [
+    "Hyperadrenocorticism (Cushing's)"
+   ],
+   "possible_treatment_categories": "Drug therapy / surgery after discrimination tests",
+   "caution": "Finding supports but does not establish a diagnosis; interpret with clinical signs."
+  },
+  {
+   "finding": "Cardiomegaly + LA enlargement on imaging with murmur",
+   "possible_condition_ids": [
+    "CND-001"
+   ],
+   "possible_condition_names": [
+    "Mitral valve disease (degenerative)"
+   ],
+   "possible_treatment_categories": "Staging-based cardiology therapy",
+   "caution": "Finding supports but does not establish a diagnosis; interpret with clinical signs."
+  },
+  {
+   "finding": "Ventricular arrhythmias on Holter / reduced systolic function on echo",
+   "possible_condition_ids": [
+    "CND-002"
+   ],
+   "possible_condition_names": [
+    "Dilated cardiomyopathy"
+   ],
+   "possible_treatment_categories": "Antiarrhythmic and inotrope drug classes; cardiology referral",
+   "caution": "Finding supports but does not establish a diagnosis; interpret with clinical signs."
+  },
+  {
+   "finding": "Crystals/stones on imaging or urinalysis",
+   "possible_condition_ids": [
+    "CND-121"
+   ],
+   "possible_condition_names": [
+    "Urolithiasis (urate / oxalate / other stones)"
+   ],
+   "possible_treatment_categories": "Stone-type-specific diet, medical dissolution or surgery",
+   "caution": "Finding supports but does not establish a diagnosis; interpret with clinical signs."
+  },
+  {
+   "finding": "Radiographic hip subluxation/OA changes",
+   "possible_condition_ids": [
+    "CND-010"
+   ],
+   "possible_condition_names": [
+    "Hip dysplasia"
+   ],
+   "possible_treatment_categories": "Weight/analgesia/rehab; surgical options by age/severity",
+   "caution": "Finding supports but does not establish a diagnosis; interpret with clinical signs."
+  },
+  {
+   "finding": "MRI: disc extrusion with cord compression",
+   "possible_condition_ids": [
+    "CND-014"
+   ],
+   "possible_condition_names": [
+    "Intervertebral disc disease"
+   ],
+   "possible_treatment_categories": "Cage rest/analgesia vs decompressive surgery",
+   "caution": "Finding supports but does not establish a diagnosis; interpret with clinical signs."
+  },
+  {
+   "finding": "Thrombocytopenia with tick-borne PCR/serology positive",
+   "possible_condition_ids": [
+    "CND-167"
+   ],
+   "possible_condition_names": [
+    "Tick-borne disease (e.g. ehrlichiosis, babesiosis)"
+   ],
+   "possible_treatment_categories": "Agent-specific antimicrobial therapy",
+   "caution": "Finding supports but does not establish a diagnosis; interpret with clinical signs."
+  },
+  {
+   "finding": "Prolonged bleeding with low vWF antigen",
+   "possible_condition_ids": [
+    "CND-132"
+   ],
+   "possible_condition_names": [
+    "von Willebrand disease"
+   ],
+   "possible_treatment_categories": "Peri-operative transfusion/DDAVP planning",
+   "caution": "Finding supports but does not establish a diagnosis; interpret with clinical signs."
+  }
+ ],
+ "emergency_signs_to_urgency": [
+  {
+   "sign": "Unproductive retching with distended abdomen",
+   "urgency": "IMMEDIATE_EMERGENCY",
+   "note": "Triage guidance; err on the side of earlier assessment"
+  },
+  {
+   "sign": "Collapse or unresponsiveness",
+   "urgency": "IMMEDIATE_EMERGENCY",
+   "note": "Triage guidance; err on the side of earlier assessment"
+  },
+  {
+   "sign": "Blue/grey/very pale gums",
+   "urgency": "IMMEDIATE_EMERGENCY",
+   "note": "Triage guidance; err on the side of earlier assessment"
+  },
+  {
+   "sign": "Laboured breathing at rest",
+   "urgency": "IMMEDIATE_EMERGENCY",
+   "note": "Triage guidance; err on the side of earlier assessment"
+  },
+  {
+   "sign": "Seizure >5 min or clusters",
+   "urgency": "IMMEDIATE_EMERGENCY",
+   "note": "Triage guidance; err on the side of earlier assessment"
+  },
+  {
+   "sign": "Unable to urinate (straining, nothing produced)",
+   "urgency": "IMMEDIATE_EMERGENCY",
+   "note": "Triage guidance; err on the side of earlier assessment"
+  },
+  {
+   "sign": "Sudden paralysis / dragging hind limbs",
+   "urgency": "IMMEDIATE_EMERGENCY",
+   "note": "Triage guidance; err on the side of earlier assessment"
+  },
+  {
+   "sign": "Heat exposure with heavy panting & weakness",
+   "urgency": "IMMEDIATE_EMERGENCY",
+   "note": "Triage guidance; err on the side of earlier assessment"
+  },
+  {
+   "sign": "Prolonged labour with no puppy",
+   "urgency": "IMMEDIATE_EMERGENCY",
+   "note": "Triage guidance; err on the side of earlier assessment"
+  },
+  {
+   "sign": "Bloody diarrhoea in a puppy",
+   "urgency": "IMMEDIATE_EMERGENCY",
+   "note": "Triage guidance; err on the side of earlier assessment"
+  },
+  {
+   "sign": "Painful red cloudy eye",
+   "urgency": "URGENT_SAME_DAY",
+   "note": "Triage guidance; err on the side of earlier assessment"
+  },
+  {
+   "sign": "Repeated vomiting with lethargy",
+   "urgency": "URGENT_SAME_DAY",
+   "note": "Triage guidance; err on the side of earlier assessment"
+  },
+  {
+   "sign": "Non-weight-bearing limb lameness",
+   "urgency": "URGENT_SAME_DAY",
+   "note": "Triage guidance; err on the side of earlier assessment"
+  },
+  {
+   "sign": "Ear pain with head tilt",
+   "urgency": "URGENT_SAME_DAY",
+   "note": "Triage guidance; err on the side of earlier assessment"
+  },
+  {
+   "sign": "Sudden increase in thirst/urination",
+   "urgency": "PROMPT_24_72H",
+   "note": "Triage guidance; err on the side of earlier assessment"
+  },
+  {
+   "sign": "Persistent cough",
+   "urgency": "PROMPT_24_72H",
+   "note": "Triage guidance; err on the side of earlier assessment"
+  },
+  {
+   "sign": "New skin lump",
+   "urgency": "PROMPT_WITHIN_WEEK",
+   "note": "Triage guidance; err on the side of earlier assessment"
+  },
+  {
+   "sign": "Gradual stiffness / reduced stamina",
+   "urgency": "ROUTINE_BOOK_VISIT",
+   "note": "Triage guidance; err on the side of earlier assessment"
+  },
+  {
+   "sign": "Bad breath/tartar",
+   "urgency": "ROUTINE_BOOK_VISIT",
+   "note": "Triage guidance; err on the side of earlier assessment"
+  },
+  {
+   "sign": "Weight gain",
+   "urgency": "ROUTINE_BOOK_VISIT",
+   "note": "Triage guidance; err on the side of earlier assessment"
+  }
+ ]
+}

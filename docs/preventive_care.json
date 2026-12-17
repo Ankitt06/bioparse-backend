@@ -1,0 +1,267 @@
+{
+ "meta": {
+  "note": "Recommendations are general and guideline-informed; none have been verified against the primary documents in this build. Country notes for India are flagged and need verification.",
+  "generated": "2026-11-16"
+ },
+ "items": [
+  {
+   "care_id": "PC-001",
+   "topic": "Vaccination - core (puppy)",
+   "applies_to": "puppy",
+   "recommendation": "CDV, CAV-2 and CPV-2: first dose 6-8 weeks, repeat every 2-4 weeks, last puppy dose at 16 weeks or older; booster at 6 or 12 months after the last puppy dose.",
+   "region": "global",
+   "reference_ids": [
+    "REF-WSAVA-VAX"
+   ],
+   "evidence_level": "L3",
+   "note": null
+  },
+  {
+   "care_id": "PC-002",
+   "topic": "Vaccination - core (adult)",
+   "applies_to": "adult",
+   "recommendation": "After the 6-12 month booster, core vaccines no more often than every 3 years in most dogs (check product data sheet and local requirements).",
+   "region": "global",
+   "reference_ids": [
+    "REF-WSAVA-VAX",
+    "REF-AAHA-VAX"
+   ],
+   "evidence_level": "L3",
+   "note": null
+  },
+  {
+   "care_id": "PC-003",
+   "topic": "Vaccination - senior",
+   "applies_to": "senior",
+   "recommendation": "Continue core protection by risk-benefit; consider titre testing where appropriate; individualise non-core vaccines.",
+   "region": "global",
+   "reference_ids": [
+    "REF-WSAVA-VAX"
+   ],
+   "evidence_level": "L3",
+   "note": null
+  },
+  {
+   "care_id": "PC-004",
+   "topic": "Vaccination - non-core",
+   "applies_to": "all",
+   "recommendation": "Leptospira, Bordetella/CPiV, canine influenza, Borrelia etc. by lifestyle and regional risk assessment.",
+   "region": "global",
+   "reference_ids": [
+    "REF-WSAVA-VAX"
+   ],
+   "evidence_level": "L3",
+   "note": null
+  },
+  {
+   "care_id": "PC-005",
+   "topic": "Rabies vaccination",
+   "applies_to": "all",
+   "recommendation": "Required by law in many countries; follow local schedule and product label.",
+   "region": "global",
+   "reference_ids": [
+    "REF-WSAVA-VAX",
+    "REF-WHO-RABIES"
+   ],
+   "evidence_level": "L3",
+   "note": null
+  },
+  {
+   "care_id": "PC-006",
+   "topic": "Rabies vaccination - India",
+   "applies_to": "all",
+   "recommendation": "India is rabies-endemic. First dose is commonly given around 12 weeks with a booster at ~1 year and then per local protocol/municipal licensing; verify current state/municipal rules and product label before relying on this entry.",
+   "region": "India",
+   "reference_ids": [
+    "REF-WHO-RABIES"
+   ],
+   "evidence_level": "L4",
+   "note": "Schedule detail should be verified against the current official Indian guidance."
+  },
+  {
+   "care_id": "PC-007",
+   "topic": "Deworming",
+   "applies_to": "puppy",
+   "recommendation": "Begin in early puppyhood and repeat at short intervals during weaning and the first months per local protocol; faecal testing guides adult schedule. Use licensed products per label.",
+   "region": "global",
+   "reference_ids": [
+    "REF-ESCCAP"
+   ],
+   "evidence_level": "L3",
+   "note": null
+  },
+  {
+   "care_id": "PC-008",
+   "topic": "Deworming",
+   "applies_to": "adult",
+   "recommendation": "Adult schedule by risk (faecal testing or periodic treatment per local guidance); zoonotic hookworm/roundworm considerations in households with children.",
+   "region": "global",
+   "reference_ids": [
+    "REF-ESCCAP",
+    "REF-CAPC"
+   ],
+   "evidence_level": "L3",
+   "note": null
+  },
+  {
+   "care_id": "PC-009",
+   "topic": "Ectoparasites (flea/tick)",
+   "applies_to": "all",
+   "recommendation": "Year-round ectoparasite control in tropical/warm regions; choose products licensed for dogs and check MDR1/size/age restrictions.",
+   "region": "global",
+   "reference_ids": [
+    "REF-ESCCAP"
+   ],
+   "evidence_level": "L3",
+   "note": null
+  },
+  {
+   "care_id": "PC-010",
+   "topic": "Ectoparasites and tick-borne disease - India",
+   "applies_to": "all",
+   "recommendation": "Ehrlichiosis and babesiosis are common concerns in India; maintain tick control, check dogs regularly and test febrile or anaemic dogs.",
+   "region": "India",
+   "reference_ids": [
+    "REF-ESCCAP"
+   ],
+   "evidence_level": "L4",
+   "note": "Source PDF lists tick-borne disease as the main concern for native Indian breeds (L2)."
+  },
+  {
+   "care_id": "PC-011",
+   "topic": "Heartworm risk assessment",
+   "applies_to": "all",
+   "recommendation": "Assess regional prevalence and travel history; prevention and annual testing where endemic. Local prevalence data should be checked.",
+   "region": "global",
+   "reference_ids": [
+    "REF-CAPC"
+   ],
+   "evidence_level": "L4",
+   "note": "Prevalence varies across India; confirm local epidemiology."
+  },
+  {
+   "care_id": "PC-012",
+   "topic": "Dental hygiene",
+   "applies_to": "all",
+   "recommendation": "Daily tooth brushing is the gold standard; annual oral exam (earlier and more frequent in toy/small breeds); professional cleaning under anaesthesia when indicated; VOHC-accepted products.",
+   "region": "global",
+   "reference_ids": [
+    "REF-VOHC",
+    "REF-AAHA-LIFESTAGE"
+   ],
+   "evidence_level": "L3",
+   "note": null
+  },
+  {
+   "care_id": "PC-013",
+   "topic": "Nutrition",
+   "applies_to": "puppy",
+   "recommendation": "Complete and balanced puppy diet; large/giant breeds need large-breed puppy formulations and controlled growth.",
+   "region": "global",
+   "reference_ids": [
+    "REF-WSAVA-NUTR",
+    "REF-AAHA-NUTR"
+   ],
+   "evidence_level": "L3",
+   "note": null
+  },
+  {
+   "care_id": "PC-014",
+   "topic": "Nutrition",
+   "applies_to": "adult",
+   "recommendation": "Complete and balanced diet at calorie level that maintains ideal BCS (4-5/9) and good muscle condition.",
+   "region": "global",
+   "reference_ids": [
+    "REF-WSAVA-NUTR",
+    "REF-AAHA-NUTR"
+   ],
+   "evidence_level": "L3",
+   "note": null
+  },
+  {
+   "care_id": "PC-015",
+   "topic": "Nutrition",
+   "applies_to": "senior",
+   "recommendation": "Adjust energy and protein to body/muscle condition; address comorbidities (kidney, heart, joints) with clinician guidance.",
+   "region": "global",
+   "reference_ids": [
+    "REF-WSAVA-NUTR"
+   ],
+   "evidence_level": "L3",
+   "note": null
+  },
+  {
+   "care_id": "PC-016",
+   "topic": "Body & muscle condition scoring",
+   "applies_to": "all",
+   "recommendation": "Record 9-point BCS and muscle condition score (normal/mild/moderate/severe loss) at every visit.",
+   "region": "global",
+   "reference_ids": [
+    "REF-WSAVA-NUTR"
+   ],
+   "evidence_level": "L3",
+   "note": null
+  },
+  {
+   "care_id": "PC-017",
+   "topic": "Exercise and rehabilitation",
+   "applies_to": "all",
+   "recommendation": "Regular low-impact exercise; controlled exercise during growth in large/giant breeds; physiotherapy/hydrotherapy for orthopedic or neurological disease.",
+   "region": "global",
+   "reference_ids": [
+    "REF-AAHA-LIFESTAGE"
+   ],
+   "evidence_level": "L3",
+   "note": null
+  },
+  {
+   "care_id": "PC-018",
+   "topic": "Reproductive health",
+   "applies_to": "all",
+   "recommendation": "Spay/neuter timing is individualised (size, breed, health, owner goals); screen breeding stock for breed-specific disease; plan for dystocia-prone breeds.",
+   "region": "global",
+   "reference_ids": [
+    "REF-AAHA-LIFESTAGE"
+   ],
+   "evidence_level": "L3",
+   "note": null
+  },
+  {
+   "care_id": "PC-019",
+   "topic": "Senior wellness screening",
+   "applies_to": "senior",
+   "recommendation": "Six-monthly exam; CBC/chemistry/urinalysis, SDMA, T4, blood pressure; pain, cognition and mobility assessment; lump mapping.",
+   "region": "global",
+   "reference_ids": [
+    "REF-AAHA-LIFESTAGE"
+   ],
+   "evidence_level": "L3",
+   "note": null
+  },
+  {
+   "care_id": "PC-020",
+   "topic": "Palliative and end-of-life care",
+   "applies_to": "geriatric",
+   "recommendation": "Quality-of-life scoring, pain control, nursing care, hospice/palliative planning and euthanasia discussion.",
+   "region": "global",
+   "reference_ids": [
+    "REF-AAHA-EOL",
+    "REF-AAHA-PAIN"
+   ],
+   "evidence_level": "L3",
+   "note": null
+  },
+  {
+   "care_id": "PC-021",
+   "topic": "Heat management - India",
+   "applies_to": "all",
+   "recommendation": "Plains climates: avoid midday exercise, ensure shade/water/ventilation; higher risk in brachycephalic, giant and thick-coated breeds.",
+   "region": "India",
+   "reference_ids": [
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "note": null
+  }
+ ]
+}

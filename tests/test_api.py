@@ -89,3 +89,51 @@ def test_pet_ingest_reconcile_and_recommend_flow():
     assert body["sample_size"] == 3
     assert body["tests"][0]["name"] == "Creatinine"
     assert body["treatments"][0]["name"] == "Renal Diet + Subcutaneous Fluids"
+    assert body["sparse_warning"] is True
+    assert body["reference_support"]["available"] is True
+    assert body["reference_support"]["breed_matched"] == "Golden Retriever"
+
+
+def test_idempotent_seeding_and_listings():
+    from app.database import SessionLocal
+    from app.seed import seed_categories
+
+    db = SessionLocal()
+    try:
+        first_inserted = seed_categories(db)
+        second_inserted = seed_categories(db)
+        assert second_inserted == 0
+        assert first_inserted >= 0
+    finally:
+        db.close()
+
+    cats_res = client.get("/api/v1/categories")
+    assert cats_res.status_code == 200
+    labels = {c["label"] for c in cats_res.json()}
+    assert "Golden Retriever (All Ages)" in labels
+    assert "All Canines — Senior (84-240m)" in labels
+
+    pets_res = client.get("/api/v1/pets")
+    assert pets_res.status_code == 200
+    assert len(pets_res.json()) >= 3
+
+
+def test_sparse_cohort_and_reference_decision_support():
+    cats_res = client.get("/api/v1/categories")
+    cats = cats_res.json()
+    beagle_cat = next(c for c in cats if c["label"] == "Beagle (All Ages)")
+
+    rec_res = client.get(
+        f"/api/v1/recommendations/{beagle_cat['category_id']}?complaints=unproductive retching, distended tense abdomen"
+    )
+    assert rec_res.status_code == 200
+    body = rec_res.json()
+    assert body["suppressed"] is True
+    assert body["sample_size"] == 0
+    ref = body["reference_support"]
+    assert ref["available"] is True
+    assert ref["breed_matched"] == "Beagle"
+    assert len(ref["emergency_flags"]) >= 1
+    assert any(f["emergency_id"] == "EM-GDV" for f in ref["emergency_flags"])
+    assert len(ref["preventive_care"]) >= 1
+    assert len(ref["references"]) >= 1

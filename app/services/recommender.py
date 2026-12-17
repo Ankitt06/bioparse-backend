@@ -1,6 +1,8 @@
 from collections import defaultdict
+from typing import Optional, cast
 from sqlalchemy.orm import Session
 from ..models import AnonymizedPetCase, BreedCategory
+from .reference_kb import get_reference_decision_support
 
 MIN_COHORT_SIZE = 3
 
@@ -16,13 +18,23 @@ def generate_cohort_recommendations(db: Session, category: BreedCategory, compla
     cases = q.all()
     n = len(cases)
 
+    reference_support = get_reference_decision_support(
+        species=cast(str, category.species),
+        breed_filter=cast(Optional[str], category.breed_filter),
+        min_age_months=cast(int, category.min_age_months),
+        max_age_months=cast(int, category.max_age_months),
+        complaints_query=complaints_query,
+    )
+
     if n < MIN_COHORT_SIZE:
         return {
             "category": category.label,
             "suppressed": True,
+            "sample_size": n,
             "message": f"Sparse cohort (n={n} < {MIN_COHORT_SIZE} anonymized pets). Verify more cases to unlock cohort patterns.",
             "tests": [],
             "treatments": [],
+            "reference_support": reference_support,
         }
 
     query_terms = {c.strip().lower() for c in complaints_query.split(",") if c.strip()}
@@ -76,4 +88,5 @@ def generate_cohort_recommendations(db: Session, category: BreedCategory, compla
         "sparse_warning": n < 10,
         "tests": tests[:5],
         "treatments": treatments[:5],
+        "reference_support": reference_support,
     }

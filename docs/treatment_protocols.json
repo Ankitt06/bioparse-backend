@@ -1,0 +1,5724 @@
+{
+ "meta": {
+  "generated": "2026-11-16",
+  "warning": "Educational management categories only. These are NOT validated clinical protocols and contain NO medication doses."
+ },
+ "treatments": [
+  {
+   "condition_id": "CND-001",
+   "condition_name": "Mitral valve disease (degenerative)",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "staging-based therapy per ACVIM consensus (e.g. diuretic and pimobendan classes at appropriate stages)",
+    "ACE inhibitors in selected cases"
+   ],
+   "medical_treatment_categories": [
+    "staging-based therapy per ACVIM consensus (e.g. diuretic and pimobendan classes at appropriate stages)",
+    "ACE inhibitors in selected cases"
+   ],
+   "surgical_options": [
+    "mitral valve repair at specialist centres (limited availability)"
+   ],
+   "rehabilitation": [
+    "none specific"
+   ],
+   "nutritional_management": [
+    "sodium moderation as disease advances",
+    "maintain muscle condition"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Resting respiratory rate monitoring by owner is a key tool."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-ACVIM-MMVD"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-002",
+   "condition_name": "Dilated cardiomyopathy",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "antiarrhythmic and pimobendan classes",
+    "diuretics",
+    "ACE inhibitors",
+    "taurine/carnitine assessment"
+   ],
+   "medical_treatment_categories": [
+    "antiarrhythmic and pimobendan classes",
+    "diuretics",
+    "ACE inhibitors",
+    "taurine/carnitine assessment"
+   ],
+   "surgical_options": [
+    "none routine"
+   ],
+   "rehabilitation": [
+    "none"
+   ],
+   "nutritional_management": [
+    "review diet (taurine status",
+    "diet-associated DCM investigations)"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Occult (preclinical) phase can be long; sudden death may be first sign."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-003",
+   "condition_name": "Juvenile dilated cardiomyopathy",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "cardiology-directed medical therapy per staging"
+   ],
+   "medical_treatment_categories": [
+    "cardiology-directed medical therapy per staging"
+   ],
+   "surgical_options": [
+    "as indicated by cardiologist"
+   ],
+   "rehabilitation": [
+    "controlled exercise"
+   ],
+   "nutritional_management": [
+    "diet review"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Refer to cardiology for staging."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-004",
+   "condition_name": "Cardiomyopathy (type not specified in source)",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "cardiology-directed medical therapy per staging"
+   ],
+   "medical_treatment_categories": [
+    "cardiology-directed medical therapy per staging"
+   ],
+   "surgical_options": [
+    "as indicated by cardiologist"
+   ],
+   "rehabilitation": [
+    "controlled exercise"
+   ],
+   "nutritional_management": [
+    "diet review"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Refer to cardiology for staging."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-005",
+   "condition_name": "Arrhythmogenic right ventricular cardiomyopathy",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "antiarrhythmic drug class per cardiologist"
+   ],
+   "medical_treatment_categories": [
+    "antiarrhythmic drug class per cardiologist"
+   ],
+   "surgical_options": [
+    "none"
+   ],
+   "rehabilitation": [
+    "activity restriction in symptomatic cases"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Antiarrhythmic selection and dosing require cardiology oversight."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-006",
+   "condition_name": "Subaortic (subvalvular aortic) stenosis",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "beta-blocker class in selected moderate-severe cases"
+   ],
+   "medical_treatment_categories": [
+    "beta-blocker class in selected moderate-severe cases"
+   ],
+   "surgical_options": [
+    "balloon valvuloplasty (limited benefit)"
+   ],
+   "rehabilitation": [
+    "exercise restriction in severe cases"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Murmur grade does not reliably predict severity - echo needed."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-OFA",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-007",
+   "condition_name": "Pulmonic stenosis",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "cardiology-directed medical therapy per staging"
+   ],
+   "medical_treatment_categories": [
+    "cardiology-directed medical therapy per staging"
+   ],
+   "surgical_options": [
+    "as indicated by cardiologist"
+   ],
+   "rehabilitation": [
+    "controlled exercise"
+   ],
+   "nutritional_management": [
+    "diet review"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Refer to cardiology for staging."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-008",
+   "condition_name": "Ventricular septal defect",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "cardiology-directed medical therapy per staging"
+   ],
+   "medical_treatment_categories": [
+    "cardiology-directed medical therapy per staging"
+   ],
+   "surgical_options": [
+    "as indicated by cardiologist"
+   ],
+   "rehabilitation": [
+    "controlled exercise"
+   ],
+   "nutritional_management": [
+    "diet review"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Refer to cardiology for staging."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-009",
+   "condition_name": "Heart murmur (cause to be determined)",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "cardiology-directed medical therapy per staging"
+   ],
+   "medical_treatment_categories": [
+    "cardiology-directed medical therapy per staging"
+   ],
+   "surgical_options": [
+    "as indicated by cardiologist"
+   ],
+   "rehabilitation": [
+    "controlled exercise"
+   ],
+   "nutritional_management": [
+    "diet review"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Refer to cardiology for staging."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-010",
+   "condition_name": "Hip dysplasia",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "multimodal analgesia incl. NSAID class where appropriate",
+    "joint-support nutraceuticals (variable evidence)",
+    "anti-NGF monoclonal antibody class (where licensed)"
+   ],
+   "medical_treatment_categories": [
+    "multimodal analgesia incl. NSAID class where appropriate",
+    "joint-support nutraceuticals (variable evidence)",
+    "anti-NGF monoclonal antibody class (where licensed)"
+   ],
+   "surgical_options": [
+    "juvenile pubic symphysiodesis (young puppies, selected)",
+    "triple/double pelvic osteotomy",
+    "femoral head ostectomy",
+    "total hip replacement"
+   ],
+   "rehabilitation": [
+    "controlled exercise",
+    "hydrotherapy",
+    "physiotherapy",
+    "strengthening programme"
+   ],
+   "nutritional_management": [
+    "weight control (lean body condition slows OA progression)",
+    "large-breed puppy diet"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "NSAIDs: check renal/hepatic/GI status; do not combine with corticosteroids; follow product label and clinician plan."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-OFA",
+    "REF-UCD-VGL",
+    "REF-AAHA-PAIN"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-011",
+   "condition_name": "Elbow dysplasia",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "multimodal analgesia",
+    "joint-support strategies"
+   ],
+   "medical_treatment_categories": [
+    "multimodal analgesia",
+    "joint-support strategies"
+   ],
+   "surgical_options": [
+    "arthroscopy/fragment removal",
+    "corrective osteotomy",
+    "elbow arthroplasty in selected cases"
+   ],
+   "rehabilitation": [
+    "controlled exercise",
+    "physiotherapy",
+    "hydrotherapy"
+   ],
+   "nutritional_management": [
+    "weight control",
+    "large-breed growth diet"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "NSAID cautions as for hip dysplasia."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-OFA",
+    "REF-UCD-VGL",
+    "REF-AAHA-PAIN"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-012",
+   "condition_name": "Patellar luxation",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "analgesia during flare-ups",
+    "weight management"
+   ],
+   "medical_treatment_categories": [
+    "analgesia during flare-ups",
+    "weight management"
+   ],
+   "surgical_options": [
+    "trochleoplasty",
+    "tibial tuberosity transposition",
+    "soft tissue imbrication for higher grades"
+   ],
+   "rehabilitation": [
+    "physiotherapy",
+    "controlled exercise"
+   ],
+   "nutritional_management": [
+    "weight control"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Grade and clinical signs guide whether surgery is indicated."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-OFA"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-013",
+   "condition_name": "Cranial cruciate ligament disease / rupture",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "analgesia",
+    "activity restriction (conservative care mainly for small/low-demand dogs)"
+   ],
+   "medical_treatment_categories": [
+    "analgesia",
+    "activity restriction (conservative care mainly for small/low-demand dogs)"
+   ],
+   "surgical_options": [
+    "TPLO",
+    "TTA",
+    "extracapsular stabilisation"
+   ],
+   "rehabilitation": [
+    "structured post-operative rehabilitation",
+    "hydrotherapy"
+   ],
+   "nutritional_management": [
+    "weight loss if overweight"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Contralateral CCL disease is common; surgical technique depends on size/conformation."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-AAHA-PAIN"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-014",
+   "condition_name": "Intervertebral disc disease",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "strict cage/activity restriction",
+    "analgesia",
+    "muscle relaxants",
+    "corticosteroid use is controversial - clinician decision"
+   ],
+   "medical_treatment_categories": [
+    "strict cage/activity restriction",
+    "analgesia",
+    "muscle relaxants",
+    "corticosteroid use is controversial - clinician decision"
+   ],
+   "surgical_options": [
+    "decompressive surgery (hemilaminectomy etc.) for moderate-severe deficits"
+   ],
+   "rehabilitation": [
+    "post-operative physiotherapy",
+    "hydrotherapy",
+    "bladder management"
+   ],
+   "nutritional_management": [
+    "strict weight control"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Loss of deep pain = emergency; time to surgery influences outcome."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-015",
+   "condition_name": "Legg-Calve-Perthes disease",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "analgesia",
+    "activity restriction"
+   ],
+   "medical_treatment_categories": [
+    "analgesia",
+    "activity restriction"
+   ],
+   "surgical_options": [
+    "femoral head and neck ostectomy"
+   ],
+   "rehabilitation": [
+    "physiotherapy post-surgery"
+   ],
+   "nutritional_management": [
+    "weight control"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-016",
+   "condition_name": "Osteochondritis dissecans",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "analgesia",
+    "activity modification"
+   ],
+   "medical_treatment_categories": [
+    "analgesia",
+    "activity modification"
+   ],
+   "surgical_options": [
+    "surgery per orthopaedic assessment"
+   ],
+   "rehabilitation": [
+    "physiotherapy/hydrotherapy"
+   ],
+   "nutritional_management": [
+    "weight management"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-OFA"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-017",
+   "condition_name": "Chondrodysplasia / skeletal dysplasia",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "analgesia",
+    "activity modification"
+   ],
+   "medical_treatment_categories": [
+    "analgesia",
+    "activity modification"
+   ],
+   "surgical_options": [
+    "surgery per orthopaedic assessment"
+   ],
+   "rehabilitation": [
+    "physiotherapy/hydrotherapy"
+   ],
+   "nutritional_management": [
+    "weight management"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-OFA",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-018",
+   "condition_name": "Hypertrophic osteodystrophy",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "analgesia",
+    "activity modification"
+   ],
+   "medical_treatment_categories": [
+    "analgesia",
+    "activity modification"
+   ],
+   "surgical_options": [
+    "surgery per orthopaedic assessment"
+   ],
+   "rehabilitation": [
+    "physiotherapy/hydrotherapy"
+   ],
+   "nutritional_management": [
+    "weight management"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-019",
+   "condition_name": "Craniomandibular osteopathy",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "analgesia",
+    "activity modification"
+   ],
+   "medical_treatment_categories": [
+    "analgesia",
+    "activity modification"
+   ],
+   "surgical_options": [
+    "surgery per orthopaedic assessment"
+   ],
+   "rehabilitation": [
+    "physiotherapy/hydrotherapy"
+   ],
+   "nutritional_management": [
+    "weight management"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-020",
+   "condition_name": "Premature closure of distal radial physis",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "analgesia",
+    "activity modification"
+   ],
+   "medical_treatment_categories": [
+    "analgesia",
+    "activity modification"
+   ],
+   "surgical_options": [
+    "surgery per orthopaedic assessment"
+   ],
+   "rehabilitation": [
+    "physiotherapy/hydrotherapy"
+   ],
+   "nutritional_management": [
+    "weight management"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-021",
+   "condition_name": "Limb fracture (fine-boned toy breeds)",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "analgesia",
+    "activity modification"
+   ],
+   "medical_treatment_categories": [
+    "analgesia",
+    "activity modification"
+   ],
+   "surgical_options": [
+    "surgery per orthopaedic assessment"
+   ],
+   "rehabilitation": [
+    "physiotherapy/hydrotherapy"
+   ],
+   "nutritional_management": [
+    "weight management"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-022",
+   "condition_name": "Hemivertebrae",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "analgesia",
+    "activity modification"
+   ],
+   "medical_treatment_categories": [
+    "analgesia",
+    "activity modification"
+   ],
+   "surgical_options": [
+    "surgery per orthopaedic assessment"
+   ],
+   "rehabilitation": [
+    "physiotherapy/hydrotherapy"
+   ],
+   "nutritional_management": [
+    "weight management"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-023",
+   "condition_name": "Osteoarthritis",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "analgesia",
+    "activity modification"
+   ],
+   "medical_treatment_categories": [
+    "analgesia",
+    "activity modification"
+   ],
+   "surgical_options": [
+    "surgery per orthopaedic assessment"
+   ],
+   "rehabilitation": [
+    "physiotherapy/hydrotherapy"
+   ],
+   "nutritional_management": [
+    "weight management"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-AAHA-PAIN"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-024",
+   "condition_name": "Exertional / working-related musculoskeletal injury",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "analgesia",
+    "activity modification"
+   ],
+   "medical_treatment_categories": [
+    "analgesia",
+    "activity modification"
+   ],
+   "surgical_options": [
+    "surgery per orthopaedic assessment"
+   ],
+   "rehabilitation": [
+    "physiotherapy/hydrotherapy"
+   ],
+   "nutritional_management": [
+    "weight management"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-025",
+   "condition_name": "Osteosarcoma",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "analgesia",
+    "adjuvant chemotherapy"
+   ],
+   "medical_treatment_categories": [
+    "analgesia",
+    "adjuvant chemotherapy"
+   ],
+   "surgical_options": [
+    "limb amputation or limb-sparing",
+    "stereotactic/palliative radiation"
+   ],
+   "rehabilitation": [
+    "adaptation to amputation"
+   ],
+   "nutritional_management": [
+    "maintain body condition"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Persistent lameness in a large-breed adult should not be assumed to be arthritis without imaging."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-026",
+   "condition_name": "Cervical spondylomyelopathy (Wobbler syndrome)",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "activity restriction",
+    "anti-inflammatory strategies"
+   ],
+   "medical_treatment_categories": [
+    "activity restriction",
+    "anti-inflammatory strategies"
+   ],
+   "surgical_options": [
+    "ventral slot or dorsal decompression/fusion"
+   ],
+   "rehabilitation": [
+    "physiotherapy"
+   ],
+   "nutritional_management": [
+    "avoid over-supplementation in growing giants"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-027",
+   "condition_name": "Degenerative myelopathy",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "no curative therapy",
+    "supportive care"
+   ],
+   "medical_treatment_categories": [
+    "no curative therapy",
+    "supportive care"
+   ],
+   "surgical_options": [
+    "none"
+   ],
+   "rehabilitation": [
+    "physiotherapy and hydrotherapy may slow functional decline",
+    "mobility aids"
+   ],
+   "nutritional_management": [
+    "weight control"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Diagnosis of exclusion: compressive spinal disease must be ruled out."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-OFA",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-028",
+   "condition_name": "Spinal dysraphism",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "medical_treatment_categories": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "physiotherapy"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Many inherited neurological diseases have no cure."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-029",
+   "condition_name": "Epilepsy (idiopathic)",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "maintenance anti-seizure drug classes (choice per clinician)",
+    "rescue therapy plan for clusters"
+   ],
+   "medical_treatment_categories": [
+    "maintenance anti-seizure drug classes (choice per clinician)",
+    "rescue therapy plan for clusters"
+   ],
+   "surgical_options": [
+    "none routine"
+   ],
+   "rehabilitation": [
+    "none"
+   ],
+   "nutritional_management": [
+    "some diets with MCT being studied"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Status epilepticus (>5 min or clusters) is an emergency."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-030",
+   "condition_name": "Syringomyelia / Chiari-like malformation",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "analgesics",
+    "reduction of CSF production (drug class)",
+    "corticosteroid (clinician decision)"
+   ],
+   "medical_treatment_categories": [
+    "analgesics",
+    "reduction of CSF production (drug class)",
+    "corticosteroid (clinician decision)"
+   ],
+   "surgical_options": [
+    "foramen magnum decompression"
+   ],
+   "rehabilitation": [
+    "none"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-031",
+   "condition_name": "Pug dog encephalitis",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "immunosuppression/anticonvulsants (limited success)"
+   ],
+   "medical_treatment_categories": [
+    "immunosuppression/anticonvulsants (limited success)"
+   ],
+   "surgical_options": [
+    "none"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-032",
+   "condition_name": "Steroid-responsive meningitis-arteritis",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "prolonged immunosuppressive course"
+   ],
+   "medical_treatment_categories": [
+    "prolonged immunosuppressive course"
+   ],
+   "surgical_options": [
+    "none"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-033",
+   "condition_name": "Exercise-induced collapse",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "none specific"
+   ],
+   "medical_treatment_categories": [
+    "none specific"
+   ],
+   "surgical_options": [
+    "none"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Collapse episodes can be dangerous in heat/water."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-OFA",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-034",
+   "condition_name": "Necrotizing myelopathy",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "medical_treatment_categories": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "physiotherapy"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Many inherited neurological diseases have no cure."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-035",
+   "condition_name": "Polyneuropathy",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "medical_treatment_categories": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "physiotherapy"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Many inherited neurological diseases have no cure."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-036",
+   "condition_name": "Leonberger polyneuropathy",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "medical_treatment_categories": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "physiotherapy"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Many inherited neurological diseases have no cure."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-037",
+   "condition_name": "Inherited demyelinating neuropathy",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "medical_treatment_categories": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "physiotherapy"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Many inherited neurological diseases have no cure."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-038",
+   "condition_name": "Juvenile laryngeal paralysis & polyneuropathy",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "medical_treatment_categories": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "physiotherapy"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Many inherited neurological diseases have no cure."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-039",
+   "condition_name": "Laryngeal paralysis",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "per diagnosis"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "weight control"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-040",
+   "condition_name": "Spongiform leukoencephalomyelopathy",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "medical_treatment_categories": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "physiotherapy"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Many inherited neurological diseases have no cure."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-041",
+   "condition_name": "Canine epileptoid cramping syndrome",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "medical_treatment_categories": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "physiotherapy"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Many inherited neurological diseases have no cure."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-042",
+   "condition_name": "Scottie cramp",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "medical_treatment_categories": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "physiotherapy"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Many inherited neurological diseases have no cure."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-043",
+   "condition_name": "Episodic falling",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "medical_treatment_categories": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "physiotherapy"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Many inherited neurological diseases have no cure."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-044",
+   "condition_name": "White dog shaker syndrome",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "medical_treatment_categories": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "physiotherapy"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Many inherited neurological diseases have no cure."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-045",
+   "condition_name": "Myasthenia gravis",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "medical_treatment_categories": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "physiotherapy"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Many inherited neurological diseases have no cure."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-046",
+   "condition_name": "Muscular dystrophy",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "medical_treatment_categories": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "physiotherapy"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Many inherited neurological diseases have no cure."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-047",
+   "condition_name": "GM1 gangliosidosis",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "supportive only"
+   ],
+   "medical_treatment_categories": [
+    "supportive only"
+   ],
+   "surgical_options": [
+    "none"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-048",
+   "condition_name": "GM2 gangliosidosis",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "medical_treatment_categories": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "physiotherapy"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Many inherited neurological diseases have no cure."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-049",
+   "condition_name": "Globoid cell leukodystrophy (Krabbe)",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "medical_treatment_categories": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "physiotherapy"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Many inherited neurological diseases have no cure."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-050",
+   "condition_name": "Neuronal ceroid lipofuscinosis",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "medical_treatment_categories": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "physiotherapy"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Many inherited neurological diseases have no cure."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-051",
+   "condition_name": "Mucopolysaccharidosis",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "medical_treatment_categories": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "physiotherapy"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Many inherited neurological diseases have no cure."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-052",
+   "condition_name": "L-2-hydroxyglutaric aciduria",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "medical_treatment_categories": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "physiotherapy"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Many inherited neurological diseases have no cure."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-053",
+   "condition_name": "Axonal dystrophy",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "medical_treatment_categories": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "physiotherapy"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Many inherited neurological diseases have no cure."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-054",
+   "condition_name": "Cerebellar ataxia",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "medical_treatment_categories": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "physiotherapy"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Many inherited neurological diseases have no cure."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-055",
+   "condition_name": "Cerebellar abiotrophy",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "medical_treatment_categories": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "physiotherapy"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Many inherited neurological diseases have no cure."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-056",
+   "condition_name": "Hydrocephalus",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "medical_treatment_categories": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "physiotherapy"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Many inherited neurological diseases have no cure."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-057",
+   "condition_name": "Open fontanelle",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "medical_treatment_categories": [
+    "symptomatic/supportive therapy per neurologist"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "physiotherapy"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Many inherited neurological diseases have no cure."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-058",
+   "condition_name": "Congenital / hereditary deafness",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "none"
+   ],
+   "medical_treatment_categories": [
+    "none"
+   ],
+   "surgical_options": [
+    "none"
+   ],
+   "rehabilitation": [
+    "behavioural training with visual/vibration cues"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-OFA",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-059",
+   "condition_name": "Splenic torsion",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "diet and drug therapy per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "diet and drug therapy per diagnosis"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "therapeutic diets"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-060",
+   "condition_name": "Cleft palate",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "professional dental care"
+   ],
+   "medical_treatment_categories": [
+    "professional dental care"
+   ],
+   "surgical_options": [
+    "extractions/repair"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "dental diets"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-061",
+   "condition_name": "Progressive retinal atrophy",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "no cure",
+    "antioxidant supplements unproven"
+   ],
+   "medical_treatment_categories": [
+    "no cure",
+    "antioxidant supplements unproven"
+   ],
+   "surgical_options": [
+    "none (cataract surgery if secondary)"
+   ],
+   "rehabilitation": [
+    "environment stability for visually impaired dogs"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Many dogs adapt well; onset age varies widely by breed/form."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-OFA",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-062",
+   "condition_name": "Cataract",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "anti-inflammatory eye drops for lens-induced uveitis"
+   ],
+   "medical_treatment_categories": [
+    "anti-inflammatory eye drops for lens-induced uveitis"
+   ],
+   "surgical_options": [
+    "phacoemulsification (referral)"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-OFA",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-063",
+   "condition_name": "Glaucoma",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "ocular hypotensive drug classes",
+    "analgesia"
+   ],
+   "medical_treatment_categories": [
+    "ocular hypotensive drug classes",
+    "analgesia"
+   ],
+   "surgical_options": [
+    "laser cyclophotocoagulation",
+    "drainage implants",
+    "enucleation/prosthesis when blind & painful"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "EMERGENCY: vision can be lost within hours-days; avoid corticosteroid use before diagnosis."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-064",
+   "condition_name": "Primary lens luxation",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "miotic/anti-glaucoma therapy"
+   ],
+   "medical_treatment_categories": [
+    "miotic/anti-glaucoma therapy"
+   ],
+   "surgical_options": [
+    "lens removal (referral)",
+    "prophylactic therapy for fellow eye"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Often bilateral; secondary glaucoma risk."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-OFA",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-065",
+   "condition_name": "Collie eye anomaly",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "none"
+   ],
+   "medical_treatment_categories": [
+    "none"
+   ],
+   "surgical_options": [
+    "none"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-OFA",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-066",
+   "condition_name": "Retinal dysplasia",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "topical therapy per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "topical therapy per diagnosis"
+   ],
+   "surgical_options": [
+    "ophthalmic surgery by specialist when indicated"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Eye emergencies need same-day assessment."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-067",
+   "condition_name": "Persistent pupillary membranes",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "topical therapy per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "topical therapy per diagnosis"
+   ],
+   "surgical_options": [
+    "ophthalmic surgery by specialist when indicated"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Eye emergencies need same-day assessment."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-068",
+   "condition_name": "Congenital stationary night blindness",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "topical therapy per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "topical therapy per diagnosis"
+   ],
+   "surgical_options": [
+    "ophthalmic surgery by specialist when indicated"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Eye emergencies need same-day assessment."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-069",
+   "condition_name": "Distichiasis",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "topical therapy per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "topical therapy per diagnosis"
+   ],
+   "surgical_options": [
+    "ophthalmic surgery by specialist when indicated"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Eye emergencies need same-day assessment."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-070",
+   "condition_name": "Entropion",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "lubricants",
+    "temporary tacking in puppies"
+   ],
+   "medical_treatment_categories": [
+    "lubricants",
+    "temporary tacking in puppies"
+   ],
+   "surgical_options": [
+    "permanent eyelid correction after maturity"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Correct only after eyelid conformation matures in very young puppies (clinician judgement)."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-071",
+   "condition_name": "Ectropion",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "topical therapy per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "topical therapy per diagnosis"
+   ],
+   "surgical_options": [
+    "ophthalmic surgery by specialist when indicated"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Eye emergencies need same-day assessment."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-072",
+   "condition_name": "Cherry eye (third-eyelid gland prolapse)",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "short-term anti-inflammatory therapy"
+   ],
+   "medical_treatment_categories": [
+    "short-term anti-inflammatory therapy"
+   ],
+   "surgical_options": [
+    "gland replacement/pocket technique (avoid simple excision)"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Gland excision can precipitate dry eye."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-073",
+   "condition_name": "Keratoconjunctivitis sicca (dry eye)",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "immunomodulator eye drops",
+    "tear substitutes",
+    "antibiotics when infected"
+   ],
+   "medical_treatment_categories": [
+    "immunomodulator eye drops",
+    "tear substitutes",
+    "antibiotics when infected"
+   ],
+   "surgical_options": [
+    "parotid duct transposition (rare)"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Lifelong therapy is usually required."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-074",
+   "condition_name": "Corneal ulcer",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "topical antimicrobials",
+    "analgesia",
+    "e-collar"
+   ],
+   "medical_treatment_categories": [
+    "topical antimicrobials",
+    "analgesia",
+    "e-collar"
+   ],
+   "surgical_options": [
+    "corneal grafting/conjunctival flap for deep ulcers"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Do not use topical steroids on ulcerated corneas."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-075",
+   "condition_name": "Corneal dystrophy",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "topical therapy per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "topical therapy per diagnosis"
+   ],
+   "surgical_options": [
+    "ophthalmic surgery by specialist when indicated"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Eye emergencies need same-day assessment."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-076",
+   "condition_name": "Pannus (chronic superficial keratitis)",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "topical therapy per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "topical therapy per diagnosis"
+   ],
+   "surgical_options": [
+    "ophthalmic surgery by specialist when indicated"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Eye emergencies need same-day assessment."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-077",
+   "condition_name": "Ocular melanosis",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "topical therapy per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "topical therapy per diagnosis"
+   ],
+   "surgical_options": [
+    "ophthalmic surgery by specialist when indicated"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Eye emergencies need same-day assessment."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-078",
+   "condition_name": "Ocular defects (unspecified in source)",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "topical therapy per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "topical therapy per diagnosis"
+   ],
+   "surgical_options": [
+    "ophthalmic surgery by specialist when indicated"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Eye emergencies need same-day assessment."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-079",
+   "condition_name": "Epiphora / tear staining",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "topical therapy per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "topical therapy per diagnosis"
+   ],
+   "surgical_options": [
+    "ophthalmic surgery by specialist when indicated"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Eye emergencies need same-day assessment."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-080",
+   "condition_name": "Hypothyroidism",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "lifelong thyroid hormone replacement (dose individualised by clinician)"
+   ],
+   "medical_treatment_categories": [
+    "lifelong thyroid hormone replacement (dose individualised by clinician)"
+   ],
+   "surgical_options": [
+    "none"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "weight management"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Do not diagnose on total T4 alone; many drugs and illnesses lower T4."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-081",
+   "condition_name": "Autoimmune (lymphocytic) thyroiditis",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "hormone replacement/modulation per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "hormone replacement/modulation per diagnosis"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "weight management"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-082",
+   "condition_name": "Congenital hypothyroidism",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "hormone replacement/modulation per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "hormone replacement/modulation per diagnosis"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "weight management"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-083",
+   "condition_name": "Hypoadrenocorticism (Addison's disease)",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "mineralocorticoid and glucocorticoid replacement",
+    "crisis fluid therapy"
+   ],
+   "medical_treatment_categories": [
+    "mineralocorticoid and glucocorticoid replacement",
+    "crisis fluid therapy"
+   ],
+   "surgical_options": [
+    "none"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "normal salt diet"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Addisonian crisis is an emergency."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-084",
+   "condition_name": "Hyperadrenocorticism (Cushing's)",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "trilostane or mitotane drug classes",
+    "monitor closely"
+   ],
+   "medical_treatment_categories": [
+    "trilostane or mitotane drug classes",
+    "monitor closely"
+   ],
+   "surgical_options": [
+    "adrenalectomy or hypophysectomy (selected)"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Do not test or treat dogs without compatible signs."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-085",
+   "condition_name": "Diabetes mellitus",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "insulin therapy (type and dose by clinician)",
+    "home glucose monitoring"
+   ],
+   "medical_treatment_categories": [
+    "insulin therapy (type and dose by clinician)",
+    "home glucose monitoring"
+   ],
+   "surgical_options": [
+    "spay intact females"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "consistent high-fibre/controlled-carbohydrate diet and feeding schedule"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Hypoglycaemia is the main acute risk of insulin therapy."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-086",
+   "condition_name": "Primary hyperparathyroidism",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "hormone replacement/modulation per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "hormone replacement/modulation per diagnosis"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "weight management"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-087",
+   "condition_name": "Hypoglycemia (toy / juvenile)",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "emergency glucose correction under veterinary guidance",
+    "frequent small meals"
+   ],
+   "medical_treatment_categories": [
+    "emergency glucose correction under veterinary guidance",
+    "frequent small meals"
+   ],
+   "surgical_options": [
+    "none"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "frequent small energy-dense meals for toy puppies"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Seizing or unresponsive puppy: urgent veterinary care."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-088",
+   "condition_name": "Hyperlipidemia",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "hormone replacement/modulation per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "hormone replacement/modulation per diagnosis"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "weight management"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-089",
+   "condition_name": "Alopecia X",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "topical/systemic therapy per dermatologic diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "topical/systemic therapy per dermatologic diagnosis"
+   ],
+   "surgical_options": [
+    "none"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "skin-support diets"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-090",
+   "condition_name": "Atopic dermatitis / environmental allergy",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "JAK inhibitor/anti-IL-31 classes",
+    "allergen immunotherapy",
+    "short-course glucocorticoids",
+    "topical therapy",
+    "treat secondary infections"
+   ],
+   "medical_treatment_categories": [
+    "JAK inhibitor/anti-IL-31 classes",
+    "allergen immunotherapy",
+    "short-course glucocorticoids",
+    "topical therapy",
+    "treat secondary infections"
+   ],
+   "surgical_options": [
+    "none"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "elimination diet trial for food-responsive cases",
+    "omega-3 fatty acids"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-091",
+   "condition_name": "Flea allergy dermatitis",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "topical/systemic therapy per dermatologic diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "topical/systemic therapy per dermatologic diagnosis"
+   ],
+   "surgical_options": [
+    "none"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "skin-support diets"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-092",
+   "condition_name": "Sebaceous adenitis",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "keratolytic/emollient topical therapy",
+    "fatty-acid supplements",
+    "immunomodulators"
+   ],
+   "medical_treatment_categories": [
+    "keratolytic/emollient topical therapy",
+    "fatty-acid supplements",
+    "immunomodulators"
+   ],
+   "surgical_options": [
+    "none"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-093",
+   "condition_name": "Zinc-responsive dermatosis",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "topical/systemic therapy per dermatologic diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "topical/systemic therapy per dermatologic diagnosis"
+   ],
+   "surgical_options": [
+    "none"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "skin-support diets"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-094",
+   "condition_name": "Familial canine dermatomyositis",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "topical/systemic therapy per dermatologic diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "topical/systemic therapy per dermatologic diagnosis"
+   ],
+   "surgical_options": [
+    "none"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "skin-support diets"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-095",
+   "condition_name": "Pemphigus foliaceus",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "topical/systemic therapy per dermatologic diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "topical/systemic therapy per dermatologic diagnosis"
+   ],
+   "surgical_options": [
+    "none"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "skin-support diets"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-096",
+   "condition_name": "Discoid lupus erythematosus",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "topical/systemic therapy per dermatologic diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "topical/systemic therapy per dermatologic diagnosis"
+   ],
+   "surgical_options": [
+    "none"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "skin-support diets"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-097",
+   "condition_name": "Uveodermatologic (VKH-like) syndrome",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "topical/systemic therapy per dermatologic diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "topical/systemic therapy per dermatologic diagnosis"
+   ],
+   "surgical_options": [
+    "none"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "skin-support diets"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-098",
+   "condition_name": "Lethal acrodermatitis",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "topical/systemic therapy per dermatologic diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "topical/systemic therapy per dermatologic diagnosis"
+   ],
+   "surgical_options": [
+    "none"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "skin-support diets"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-099",
+   "condition_name": "Cutaneous mucinosis",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "topical/systemic therapy per dermatologic diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "topical/systemic therapy per dermatologic diagnosis"
+   ],
+   "surgical_options": [
+    "none"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "skin-support diets"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-100",
+   "condition_name": "Skin-fold dermatitis / pyoderma",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "topical/systemic therapy per dermatologic diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "topical/systemic therapy per dermatologic diagnosis"
+   ],
+   "surgical_options": [
+    "none"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "skin-support diets"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-101",
+   "condition_name": "Schnauzer comedo syndrome",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "topical/systemic therapy per dermatologic diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "topical/systemic therapy per dermatologic diagnosis"
+   ],
+   "surgical_options": [
+    "none"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "skin-support diets"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-102",
+   "condition_name": "Follicular dermatitis",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "topical/systemic therapy per dermatologic diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "topical/systemic therapy per dermatologic diagnosis"
+   ],
+   "surgical_options": [
+    "none"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "skin-support diets"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-103",
+   "condition_name": "Digital hyperkeratosis",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "topical/systemic therapy per dermatologic diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "topical/systemic therapy per dermatologic diagnosis"
+   ],
+   "surgical_options": [
+    "none"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "skin-support diets"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-104",
+   "condition_name": "Dermoid sinus",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "topical/systemic therapy per dermatologic diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "topical/systemic therapy per dermatologic diagnosis"
+   ],
+   "surgical_options": [
+    "none"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "skin-support diets"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-105",
+   "condition_name": "Skin infection under corded coat",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "topical/systemic therapy per dermatologic diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "topical/systemic therapy per dermatologic diagnosis"
+   ],
+   "surgical_options": [
+    "none"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "skin-support diets"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-106",
+   "condition_name": "Mange (demodectic / sarcoptic)",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "topical/systemic therapy per dermatologic diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "topical/systemic therapy per dermatologic diagnosis"
+   ],
+   "surgical_options": [
+    "none"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "skin-support diets"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-107",
+   "condition_name": "Sebaceous cysts",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "topical/systemic therapy per dermatologic diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "topical/systemic therapy per dermatologic diagnosis"
+   ],
+   "surgical_options": [
+    "none"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "skin-support diets"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-108",
+   "condition_name": "Paw-pad corns",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "topical/systemic therapy per dermatologic diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "topical/systemic therapy per dermatologic diagnosis"
+   ],
+   "surgical_options": [
+    "none"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "skin-support diets"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-109",
+   "condition_name": "Otitis externa",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "topical antimicrobial/steroid therapy",
+    "ear cleaning",
+    "systemic drugs for severe cases"
+   ],
+   "medical_treatment_categories": [
+    "topical antimicrobial/steroid therapy",
+    "ear cleaning",
+    "systemic drugs for severe cases"
+   ],
+   "surgical_options": [
+    "lateral wall resection / TECA-LBO in end-stage"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "elimination trial if food allergy suspected"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Check tympanic membrane integrity before use of ototoxic cleaners."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-110",
+   "condition_name": "Hair follicle tumors",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "chemotherapy/radiation/palliative care per oncologist"
+   ],
+   "medical_treatment_categories": [
+    "chemotherapy/radiation/palliative care per oncologist"
+   ],
+   "surgical_options": [
+    "tumour excision as indicated"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "maintain body condition"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-111",
+   "condition_name": "Gastric dilatation-volvulus",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "emergency shock therapy and decompression",
+    "analgesia",
+    "arrhythmia management"
+   ],
+   "medical_treatment_categories": [
+    "emergency shock therapy and decompression",
+    "analgesia",
+    "arrhythmia management"
+   ],
+   "surgical_options": [
+    "emergency gastric derotation + gastropexy (+/- splenectomy/gastric resection)"
+   ],
+   "rehabilitation": [
+    "post-op monitoring"
+   ],
+   "nutritional_management": [
+    "small multiple meals post-recovery"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "LIFE-THREATENING EMERGENCY. Immediate veterinary care required."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-112",
+   "condition_name": "Protein-losing enteropathy / nephropathy",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "diet and drug therapy per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "diet and drug therapy per diagnosis"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "therapeutic diets"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-113",
+   "condition_name": "Exocrine pancreatic insufficiency",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "pancreatic enzyme replacement",
+    "cobalamin supplementation",
+    "antibiotics for SIBO when indicated"
+   ],
+   "medical_treatment_categories": [
+    "pancreatic enzyme replacement",
+    "cobalamin supplementation",
+    "antibiotics for SIBO when indicated"
+   ],
+   "surgical_options": [
+    "none"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "highly digestible low-fat diet"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Lifelong therapy."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-114",
+   "condition_name": "Immunoproliferative small intestinal disease",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "diet and drug therapy per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "diet and drug therapy per diagnosis"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "therapeutic diets"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-115",
+   "condition_name": "Pancreatitis",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "analgesia",
+    "antiemetics",
+    "fluid therapy",
+    "early enteral nutrition"
+   ],
+   "medical_treatment_categories": [
+    "analgesia",
+    "antiemetics",
+    "fluid therapy",
+    "early enteral nutrition"
+   ],
+   "surgical_options": [
+    "rarely, for complications"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "low-fat, highly digestible diet",
+    "avoid fatty meals"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Hospitalisation is required for severe cases."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-116",
+   "condition_name": "Gallbladder mucocele",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "medical management in selected non-ruptured cases"
+   ],
+   "medical_treatment_categories": [
+    "medical management in selected non-ruptured cases"
+   ],
+   "surgical_options": [
+    "cholecystectomy"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "low-fat diet"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Biliary rupture is an emergency."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-117",
+   "condition_name": "Perianal fistula",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "diet and drug therapy per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "diet and drug therapy per diagnosis"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "therapeutic diets"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-118",
+   "condition_name": "Portosystemic shunt",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "low-protein diet",
+    "lactulose",
+    "antibiotics as medical stabilisation"
+   ],
+   "medical_treatment_categories": [
+    "low-protein diet",
+    "lactulose",
+    "antibiotics as medical stabilisation"
+   ],
+   "surgical_options": [
+    "gradual shunt attenuation (ameroid constrictor/cellophane band)"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "liver-support diet"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Anaesthetic and drug metabolism are altered."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-119",
+   "condition_name": "Copper-associated hepatopathy",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "diet and drug therapy per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "diet and drug therapy per diagnosis"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "therapeutic diets"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-120",
+   "condition_name": "Chylothorax",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "per diagnosis"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "weight control"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-121",
+   "condition_name": "Urolithiasis (urate / oxalate / other stones)",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "dissolution diets for struvite/urate (stone type dependent)",
+    "antibiotics for infection",
+    "allopurinol-type therapy for urate stones (clinician decision)"
+   ],
+   "medical_treatment_categories": [
+    "dissolution diets for struvite/urate (stone type dependent)",
+    "antibiotics for infection",
+    "allopurinol-type therapy for urate stones (clinician decision)"
+   ],
+   "surgical_options": [
+    "cystotomy",
+    "laser lithotripsy",
+    "urohydropropulsion"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "stone-type-specific urinary diet",
+    "increase water intake"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Urethral obstruction is an EMERGENCY."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-122",
+   "condition_name": "Cystinuria",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "per diagnosis"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "renal/urinary diets"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-123",
+   "condition_name": "Hereditary nephritis",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "per diagnosis"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "renal/urinary diets"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-124",
+   "condition_name": "Samoyed hereditary glomerulopathy",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "per diagnosis"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "renal/urinary diets"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-125",
+   "condition_name": "Fanconi syndrome",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "per diagnosis"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "renal/urinary diets"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-126",
+   "condition_name": "Polycystic kidney disease",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "per diagnosis"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "renal/urinary diets"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-127",
+   "condition_name": "Renal amyloidosis",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "per diagnosis"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "renal/urinary diets"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-128",
+   "condition_name": "Shar-Pei fever / familial amyloidosis",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "per diagnosis"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "renal/urinary diets"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-129",
+   "condition_name": "Renal dysplasia / juvenile renal disease",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "per diagnosis"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "renal/urinary diets"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-130",
+   "condition_name": "Chronic kidney disease",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "renal diet",
+    "phosphate binders",
+    "antihypertensives",
+    "antiemetics",
+    "treat proteinuria"
+   ],
+   "medical_treatment_categories": [
+    "renal diet",
+    "phosphate binders",
+    "antihypertensives",
+    "antiemetics",
+    "treat proteinuria"
+   ],
+   "surgical_options": [
+    "none"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "renal veterinary diet",
+    "hydration"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Avoid nephrotoxic drugs."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-IRIS"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-131",
+   "condition_name": "Urinary incontinence",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "per diagnosis"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "renal/urinary diets"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-132",
+   "condition_name": "von Willebrand disease",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "transfusion support (plasma/cryoprecipitate) peri-operatively",
+    "DDAVP in selected type 1 cases"
+   ],
+   "medical_treatment_categories": [
+    "transfusion support (plasma/cryoprecipitate) peri-operatively",
+    "DDAVP in selected type 1 cases"
+   ],
+   "surgical_options": [
+    "peri-operative planning"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Clinical severity varies by type; inform surgical team of status."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-OFA",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-133",
+   "condition_name": "Hemophilia B",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "transfusion/supportive therapy",
+    "per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "transfusion/supportive therapy",
+    "per diagnosis"
+   ],
+   "surgical_options": [
+    "peri-operative planning"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Check bleeding disorder status before elective surgery."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-134",
+   "condition_name": "Factor VII deficiency",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "transfusion/supportive therapy",
+    "per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "transfusion/supportive therapy",
+    "per diagnosis"
+   ],
+   "surgical_options": [
+    "peri-operative planning"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Check bleeding disorder status before elective surgery."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-135",
+   "condition_name": "Factor XI deficiency",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "transfusion/supportive therapy",
+    "per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "transfusion/supportive therapy",
+    "per diagnosis"
+   ],
+   "surgical_options": [
+    "peri-operative planning"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Check bleeding disorder status before elective surgery."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-136",
+   "condition_name": "Glanzmann's thrombasthenia",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "transfusion/supportive therapy",
+    "per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "transfusion/supportive therapy",
+    "per diagnosis"
+   ],
+   "surgical_options": [
+    "peri-operative planning"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Check bleeding disorder status before elective surgery."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-137",
+   "condition_name": "Platelet function disorder",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "transfusion/supportive therapy",
+    "per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "transfusion/supportive therapy",
+    "per diagnosis"
+   ],
+   "surgical_options": [
+    "peri-operative planning"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Check bleeding disorder status before elective surgery."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-138",
+   "condition_name": "Pyruvate kinase deficiency",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "transfusion/supportive therapy",
+    "per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "transfusion/supportive therapy",
+    "per diagnosis"
+   ],
+   "surgical_options": [
+    "peri-operative planning"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Check bleeding disorder status before elective surgery."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-139",
+   "condition_name": "Phosphofructokinase deficiency",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "transfusion/supportive therapy",
+    "per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "transfusion/supportive therapy",
+    "per diagnosis"
+   ],
+   "surgical_options": [
+    "peri-operative planning"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Check bleeding disorder status before elective surgery."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-140",
+   "condition_name": "Immune-mediated hemolytic anemia",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "immunosuppression",
+    "anticoagulant/antithrombotic support",
+    "transfusion as needed"
+   ],
+   "medical_treatment_categories": [
+    "immunosuppression",
+    "anticoagulant/antithrombotic support",
+    "transfusion as needed"
+   ],
+   "surgical_options": [
+    "none"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "High-mortality; thromboembolism risk."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-141",
+   "condition_name": "Cyclic neutropenia",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "transfusion/supportive therapy",
+    "per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "transfusion/supportive therapy",
+    "per diagnosis"
+   ],
+   "surgical_options": [
+    "peri-operative planning"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Check bleeding disorder status before elective surgery."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-142",
+   "condition_name": "Leukocyte adhesion deficiency",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "transfusion/supportive therapy",
+    "per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "transfusion/supportive therapy",
+    "per diagnosis"
+   ],
+   "surgical_options": [
+    "peri-operative planning"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Check bleeding disorder status before elective surgery."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-143",
+   "condition_name": "Trapped neutrophil syndrome",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "transfusion/supportive therapy",
+    "per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "transfusion/supportive therapy",
+    "per diagnosis"
+   ],
+   "surgical_options": [
+    "peri-operative planning"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Check bleeding disorder status before elective surgery."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-144",
+   "condition_name": "Autoimmune disorders (unspecified)",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "immunomodulation per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "immunomodulation per diagnosis"
+   ],
+   "surgical_options": [
+    "n/a"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-145",
+   "condition_name": "Hemangiosarcoma",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "adjuvant chemotherapy",
+    "supportive transfusion"
+   ],
+   "medical_treatment_categories": [
+    "adjuvant chemotherapy",
+    "supportive transfusion"
+   ],
+   "surgical_options": [
+    "splenectomy/mass removal"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Ruptured mass: EMERGENCY."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-146",
+   "condition_name": "Lymphoma",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "multi-agent chemotherapy",
+    "supportive care"
+   ],
+   "medical_treatment_categories": [
+    "multi-agent chemotherapy",
+    "supportive care"
+   ],
+   "surgical_options": [
+    "none routine"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-147",
+   "condition_name": "Histiocytic sarcoma",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "chemotherapy/radiation/palliative care per oncologist"
+   ],
+   "medical_treatment_categories": [
+    "chemotherapy/radiation/palliative care per oncologist"
+   ],
+   "surgical_options": [
+    "tumour excision as indicated"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "maintain body condition"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-148",
+   "condition_name": "Mast cell tumor",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "antihistamine/GI protectants peri-operatively",
+    "KIT inhibitors/chemo for higher grades"
+   ],
+   "medical_treatment_categories": [
+    "antihistamine/GI protectants peri-operatively",
+    "KIT inhibitors/chemo for higher grades"
+   ],
+   "surgical_options": [
+    "wide excision"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Any new lump should be sampled."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-149",
+   "condition_name": "Transitional cell carcinoma (bladder)",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "chemotherapy/radiation/palliative care per oncologist"
+   ],
+   "medical_treatment_categories": [
+    "chemotherapy/radiation/palliative care per oncologist"
+   ],
+   "surgical_options": [
+    "tumour excision as indicated"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "maintain body condition"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-150",
+   "condition_name": "Squamous cell carcinoma (digit)",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "chemotherapy/radiation/palliative care per oncologist"
+   ],
+   "medical_treatment_categories": [
+    "chemotherapy/radiation/palliative care per oncologist"
+   ],
+   "surgical_options": [
+    "tumour excision as indicated"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "maintain body condition"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-151",
+   "condition_name": "Gastric carcinoma",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "chemotherapy/radiation/palliative care per oncologist"
+   ],
+   "medical_treatment_categories": [
+    "chemotherapy/radiation/palliative care per oncologist"
+   ],
+   "surgical_options": [
+    "tumour excision as indicated"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "maintain body condition"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-152",
+   "condition_name": "Brachycephalic obstructive airway syndrome",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "weight loss",
+    "heat avoidance",
+    "corticosteroid short courses in crises (clinician decision)",
+    "GI therapy for associated disease"
+   ],
+   "medical_treatment_categories": [
+    "weight loss",
+    "heat avoidance",
+    "corticosteroid short courses in crises (clinician decision)",
+    "GI therapy for associated disease"
+   ],
+   "surgical_options": [
+    "nares resection",
+    "soft-palate resection",
+    "laryngeal sacculectomy",
+    "turbinate ablation (selected)"
+   ],
+   "rehabilitation": [
+    "none"
+   ],
+   "nutritional_management": [
+    "strict weight management"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Anesthesia: pre-oxygenate, small ET tube, delayed extubation (per source PDF); recover sternal and monitored."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-153",
+   "condition_name": "Tracheal collapse",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "cough suppressants",
+    "bronchodilators",
+    "anti-inflammatory strategies per clinician",
+    "treat comorbid heart/airway disease"
+   ],
+   "medical_treatment_categories": [
+    "cough suppressants",
+    "bronchodilators",
+    "anti-inflammatory strategies per clinician",
+    "treat comorbid heart/airway disease"
+   ],
+   "surgical_options": [
+    "tracheal stenting/extraluminal prosthesis in refractory cases"
+   ],
+   "rehabilitation": [
+    "none"
+   ],
+   "nutritional_management": [
+    "weight loss"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-154",
+   "condition_name": "Idiopathic pulmonary fibrosis",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "per diagnosis"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "weight control"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-155",
+   "condition_name": "Primary ciliary dyskinesia",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "per diagnosis"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "weight control"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-156",
+   "condition_name": "Pneumonia",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "per diagnosis"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "weight control"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-157",
+   "condition_name": "Heat-related illness",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "cooling measures",
+    "IV fluids",
+    "oxygen",
+    "treatment of complications"
+   ],
+   "medical_treatment_categories": [
+    "cooling measures",
+    "IV fluids",
+    "oxygen",
+    "treatment of complications"
+   ],
+   "surgical_options": [
+    "none"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "EMERGENCY. Brachycephalic/giant/dark-coated dogs at higher risk; relevant for hot Indian plains."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-158",
+   "condition_name": "Breed-associated anesthetic sensitivity",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "anaesthetic protocol tailored to lean body mass",
+    "avoid thiobarbiturates",
+    "monitor temperature"
+   ],
+   "medical_treatment_categories": [
+    "anaesthetic protocol tailored to lean body mass",
+    "avoid thiobarbiturates",
+    "monitor temperature"
+   ],
+   "surgical_options": [
+    "n/a"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Per source PDF: sighthounds have low body fat and reduced hepatic clearance - adjust dosing and monitor temperature closely."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-159",
+   "condition_name": "Hypothermia risk (low body fat)",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "per diagnosis"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-160",
+   "condition_name": "MDR1 (ABCB1) drug sensitivity",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "avoid or dose-adjust affected drugs (e.g. ivermectin at higher doses, loperamide, certain chemotherapy/sedatives) per clinician"
+   ],
+   "medical_treatment_categories": [
+    "avoid or dose-adjust affected drugs (e.g. ivermectin at higher doses, loperamide, certain chemotherapy/sedatives) per clinician"
+   ],
+   "surgical_options": [
+    "n/a"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Flag all medication orders for affected/heterozygous status."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-UCD-VGL"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-161",
+   "condition_name": "Obesity",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "weight-loss plan with diet & exercise",
+    "pharmacological aids are limited"
+   ],
+   "medical_treatment_categories": [
+    "weight-loss plan with diet & exercise",
+    "pharmacological aids are limited"
+   ],
+   "surgical_options": [
+    "none"
+   ],
+   "rehabilitation": [
+    "low-impact exercise",
+    "hydrotherapy"
+   ],
+   "nutritional_management": [
+    "calorie-controlled veterinary weight-loss diet",
+    "measured feeding (weigh food)"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Rapid weight loss is unsafe."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-AAHA-NUTR",
+    "REF-WSAVA-NUTR"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-162",
+   "condition_name": "Dental / periodontal disease",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "professional scale & polish under anaesthesia",
+    "antibiotics only when indicated",
+    "analgesia"
+   ],
+   "medical_treatment_categories": [
+    "professional scale & polish under anaesthesia",
+    "antibiotics only when indicated",
+    "analgesia"
+   ],
+   "surgical_options": [
+    "extractions",
+    "periodontal therapy"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "dental diets/chews accepted by VOHC (evidence-supported)"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Anaesthesia risk assessment is needed (esp. brachycephalic/sighthound/cardiac cases)."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-VOHC"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-163",
+   "condition_name": "Dental crowding / retained deciduous teeth",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "professional dental care"
+   ],
+   "medical_treatment_categories": [
+    "professional dental care"
+   ],
+   "surgical_options": [
+    "extractions/repair"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "dental diets"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-164",
+   "condition_name": "Dystocia",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "medical management only in selected cases"
+   ],
+   "medical_treatment_categories": [
+    "medical management only in selected cases"
+   ],
+   "surgical_options": [
+    "caesarean section"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "EMERGENCY. Source PDF notes some breeds (e.g. English Bulldog) typically require C-section."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-165",
+   "condition_name": "Idiopathic aggression ('rage syndrome'; contested)",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "behavioural therapy",
+    "specialist referral"
+   ],
+   "medical_treatment_categories": [
+    "behavioural therapy",
+    "specialist referral"
+   ],
+   "surgical_options": [
+    "n/a"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Evidence base for \"rage syndrome\" is contested."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-166",
+   "condition_name": "Injury from dominant / aggressive interactions",
+   "detail_level": "specialty_template",
+   "standard_management_options": [
+    "per diagnosis"
+   ],
+   "medical_treatment_categories": [
+    "per diagnosis"
+   ],
+   "surgical_options": [
+    "as indicated"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-167",
+   "condition_name": "Tick-borne disease (e.g. ehrlichiosis, babesiosis)",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "species-specific antimicrobial/antiprotozoal therapy",
+    "supportive care"
+   ],
+   "medical_treatment_categories": [
+    "species-specific antimicrobial/antiprotozoal therapy",
+    "supportive care"
+   ],
+   "surgical_options": [
+    "none"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "n/a"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "Co-infections common; test for multiple agents."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-ESCCAP",
+    "REF-CAPC"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  },
+  {
+   "condition_id": "CND-168",
+   "condition_name": "Canine parvovirus enteritis",
+   "detail_level": "curated_condition_specific",
+   "standard_management_options": [
+    "intensive fluid/antiemetic/antimicrobial support"
+   ],
+   "medical_treatment_categories": [
+    "intensive fluid/antiemetic/antimicrobial support"
+   ],
+   "surgical_options": [
+    "none"
+   ],
+   "rehabilitation": [
+    "n/a"
+   ],
+   "nutritional_management": [
+    "early enteral nutrition"
+   ],
+   "follow_up": [
+    "Clinician-directed re-check schedule"
+   ],
+   "contraindications_and_cautions": [
+    "EMERGENCY in puppies; isolate infectious patients."
+   ],
+   "dosing_policy": "NO DOSES PROVIDED. Drug classes only. Dosing requires patient-specific veterinary assessment.",
+   "reference_ids": [
+    "REF-USER-PDF",
+    "REF-GENERAL-TEXT",
+    "REF-WSAVA-VAX",
+    "REF-AAHA-VAX"
+   ],
+   "evidence_level": "L4",
+   "status": "educational_information_not_a_validated_clinical_protocol"
+  }
+ ]
+}
