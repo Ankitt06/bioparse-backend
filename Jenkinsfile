@@ -17,12 +17,12 @@ pipeline {
         stage('Run Pytest Suite') {
             steps {
                 sh '''
-                    rm -rf .venv
+                    rm -rf .venv lambda_worker/pkg lambda_worker/extractor.zip
                     python3 -m venv .venv
                     . .venv/bin/activate
                     pip install --upgrade pip
                     pip install -r requirements.txt
-                    pytest -v
+                    pytest -v tests
                     rm -f test_bioparse.db
                 '''
             }
