@@ -70,7 +70,7 @@ EOF
 
         stage('Smoke Test Health & Prometheus Metrics') {
             steps {
-                withCredentials([string(credentials: 'ec2-public-host', variable: 'EC2_HOST')]) {
+                withCredentials([string(credentialsId: 'ec2-public-host', variable: 'EC2_HOST')]) {
                     sh '''
                         sleep 8
                         curl -f http://${EC2_HOST}/api/health
