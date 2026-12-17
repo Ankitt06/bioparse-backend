@@ -57,9 +57,9 @@ pipeline {
                         sh '''
                             ssh -o StrictHostKeyChecking=no ubuntu@${EC2_HOST} << 'EOF'
                                 set -e
-                                cd ${APP_DIR}
+                                cd /home/ubuntu/bioparse-backend
                                 git pull origin main
-                                docker compose up -d --build
+                                docker compose up -d --build --remove-orphans
                                 docker image prune -f
 EOF
                         '''
