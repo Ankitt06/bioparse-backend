@@ -33,9 +33,11 @@ pipeline {
             steps {
                 withAWS(credentials: 'aws-credentials', region: "${AWS_REGION}") {
                     sh '''
+                        export PATH="/opt/homebrew/bin:$PATH"
                         cd lambda_worker
+                        rm -rf pkg extractor.zip
                         mkdir -p pkg
-                        pip install -r requirements.txt -t pkg/
+                        ../.venv/bin/pip install -r requirements.txt -t pkg/
                         cp extractor.py pkg/
                         cd pkg && zip -r ../extractor.zip . && cd ..
                         aws lambda update-function-code \
