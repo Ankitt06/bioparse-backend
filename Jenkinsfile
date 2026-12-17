@@ -17,6 +17,7 @@ pipeline {
         stage('Run Pytest Suite') {
             steps {
                 sh '''
+                    export PATH="/opt/homebrew/opt/libpq/bin:/opt/homebrew/bin:$PATH"
                     python3 -m venv .venv
                     . .venv/bin/activate
                     pip install --upgrade pip
