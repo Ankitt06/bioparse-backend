@@ -35,7 +35,7 @@ pipeline {
                         cd lambda_worker
                         rm -rf pkg extractor.zip
                         mkdir -p pkg
-                        ../.venv/bin/pip install --no-cache-dir -r requirements.txt -t pkg/
+                        ../.venv/bin/pip install --no-cache-dir --platform manylinux2014_x86_64 --implementation cp --python-version 3.11 --only-binary=:all: -r requirements.txt -t pkg/
                         cp extractor.py pkg/
                         rm -rf pkg/googleapiclient/discovery_cache/documents
                         find pkg -type d -name "__pycache__" -exec rm -rf {} +
