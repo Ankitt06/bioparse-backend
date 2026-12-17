@@ -17,9 +17,8 @@ pipeline {
         stage('Run Pytest Suite') {
             steps {
                 sh '''
-                    export PATH="/opt/homebrew/opt/libpq/bin:/opt/homebrew/bin:$PATH"
                     rm -rf .venv
-                    python3.12 -m venv .venv
+                    python3 -m venv .venv
                     . .venv/bin/activate
                     pip install --upgrade pip
                     pip install -r requirements.txt
@@ -33,7 +32,6 @@ pipeline {
             steps {
                 withAWS(credentials: 'aws-credentials', region: "${AWS_REGION}") {
                     sh '''
-                        export PATH="/opt/homebrew/bin:$PATH"
                         cd lambda_worker
                         rm -rf pkg extractor.zip
                         mkdir -p pkg
