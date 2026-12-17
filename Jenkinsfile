@@ -35,9 +35,13 @@ pipeline {
                         cd lambda_worker
                         rm -rf pkg extractor.zip
                         mkdir -p pkg
-                        ../.venv/bin/pip install -r requirements.txt -t pkg/
+                        ../.venv/bin/pip install --no-cache-dir -r requirements.txt -t pkg/
                         cp extractor.py pkg/
-                        cd pkg && zip -r ../extractor.zip . && cd ..
+                        rm -rf pkg/googleapiclient/discovery_cache/documents
+                        find pkg -type d -name "__pycache__" -exec rm -rf {} +
+                        find pkg -type f \( -name "*.pyc" -o -name "*.pyo" \) -delete
+                        cd pkg && zip -r9 ../extractor.zip . && cd ..
+                        du -sh pkg/ extractor.zip
                         aws lambda update-function-code \
                             --function-name ${LAMBDA_NAME} \
                             --zip-file fileb://extractor.zip \
