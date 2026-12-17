@@ -39,7 +39,8 @@ pipeline {
                         cp extractor.py pkg/
                         rm -rf pkg/googleapiclient/discovery_cache/documents
                         find pkg -type d -name "__pycache__" -exec rm -rf {} +
-                        find pkg -type f \( -name "*.pyc" -o -name "*.pyo" \) -delete
+                        find pkg -type f -name "*.pyc" -delete
+                        find pkg -type f -name "*.pyo" -delete
                         cd pkg && zip -r9 ../extractor.zip . && cd ..
                         du -sh pkg/ extractor.zip
                         aws lambda update-function-code \
