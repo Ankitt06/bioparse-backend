@@ -32,7 +32,7 @@ class VetExtraction(BaseModel):
 
 
 def handler(event, context):
-    llm = ChatGoogleGenerativeAI(model="gemini-2.5-flash", temperature=0).with_structured_output(VetExtraction)
+    llm = ChatGoogleGenerativeAI(model="gemini-3.5-flash-lite", temperature=0).with_structured_output(VetExtraction)
 
     for rec in event.get("Records", []):
         bucket = rec["s3"]["bucket"]["name"]
@@ -45,6 +45,7 @@ def handler(event, context):
         reader = PdfReader(BytesIO(pdf_bytes))
         raw_text = "\n".join(page.extract_text() or "" for page in reader.pages)
 
+        # pyrefly: ignore[bad-assignment]
         extracted: VetExtraction = llm.invoke(
             f"Extract veterinary diagnostic lab report values, complaints, diagnoses, and treatments. "
             f"Mark life-threatening biomarkers as CRITICAL and estimate extraction confidence (0.0 to 1.0):\n\n{raw_text[:12000]}"
